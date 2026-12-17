@@ -1,0 +1,696 @@
+[
+  {
+    "iso": "ARG",
+    "country": "Argentina",
+    "relevance": "none",
+    "relevance_reason": "The only candidate passage is about fear of AI and its productivity effects; the 'dystopian scenarios' concern arguments for State control of the economy, not information integrity.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "AUS",
+    "country": "Australia",
+    "relevance": "adjacent",
+    "relevance_reason": "Social media is discussed as an age-restriction and platform-regulation matter (an under-16 ban, a digital duty of care), not in connection with misinformation, hate speech or manipulation.",
+    "summary": "Cites the social media ban for under-16s that resulted from Australian parents' campaign; social media is raised as an age-restriction matter, not linked to information integrity.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Last year at this assembly, Australian parents spoke to world leaders about their campaign, resulting in our nation's social media ban for under 16."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN transcript. Close call with passing/platforms_governance: p1 also reports a newly announced 'digital duty of care', and the full statement says its purpose is to let people 'determine what appears in their feed'. Neither is linked to misinformation, hate speech or manipulation, so coded adjacent."
+  },
+  {
+    "iso": "BLR",
+    "country": "Belarus",
+    "relevance": "passing",
+    "relevance_reason": "'Manipulation of public consciousness' is named once, as one item in a list of methods, without development.",
+    "summary": "Lists 'manipulation of public consciousness', alongside bribery and persecution, among the well-rehearsed methods by which those who 'dare to speak the truth' are removed, then says many in the West cling to their dominance.",
+    "framings": [
+      "democracy"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "And those who nevertheless dare to speak the truth are quickly removed from the game."
+      },
+      {
+        "id": "q2",
+        "passage": "p2",
+        "text": "The scenario is well rehearsed: manipulation of public consciousness, bribery, unfounded persecution, life-threatening actions. Many in the West are clinging with their last strength to their dominance."
+      }
+    ],
+    "framing_evidence": {
+      "democracy": [
+        "q1",
+        "q2"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine translation of the delegation's PDF. The sentence before p2 (outside the passage) identifies those who 'speak the truth' as 'Sensible politicians in Europe'; that context is the basis for the democracy framing (close call with sovereignty). No actor is grammatically named as carrying out the manipulation (context points to the West / EU leadership), so attributed_to is left empty. p1 ('main narrative'), p3 and p4 are false positives."
+  },
+  {
+    "iso": "BLZ",
+    "country": "Belize",
+    "relevance": "none",
+    "relevance_reason": "'lies' occurs only as a verb ('Our complicity lies in'); the passage concerns Palestine and has no information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "BTN",
+    "country": "Bhutan",
+    "relevance": "none",
+    "relevance_reason": "'lies' occurs only in the locative sense ('Beyond that border lies'); no information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "BRN",
+    "country": "Brunei",
+    "relevance": "adjacent",
+    "relevance_reason": "Journalists appear only as casualties in Gaza (codebook: journalists killed in a war); p2 and p3 are false positives ('lies' as a verb, a source URL).",
+    "summary": "Notes that journalists, along with medics, humanitarian workers and United Nations personnel, have lost their lives in Gaza while carrying out their duties.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Medics, journalists, humanitarian workers and United Nations personnel have also lost their lives while carrying out their duties."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "CPV",
+    "country": "Cape Verde",
+    "relevance": "none",
+    "relevance_reason": "'lies' occurs only in the locative sense ('a nation's greatest wealth lies in its people'); no information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "CRI",
+    "country": "Costa Rica",
+    "relevance": "none",
+    "relevance_reason": "'polarization' refers to geopolitical fragmentation and divisions among States, and 'technological transformation' is mentioned only generally; no reference to information disorder.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine translation."
+  },
+  {
+    "iso": "CUB",
+    "country": "Cuba",
+    "relevance": "substantive",
+    "relevance_reason": "Three consecutive sentences describe a US 'media and cognitive warfare' against Cuba and false claims spread on US communication platforms, but the topic is confined to one stretch of the statement.",
+    "summary": "Describes a 'brutal media and cognitive warfare' accompanying US aggression, calls it interference in Cuba's internal affairs, and says the US government floods its communication platforms with false claims through hired spokespersons and publications.",
+    "framings": [
+      "conflict_security",
+      "targeted",
+      "sovereignty"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "This aggression is being accompanied by a brutal media and cognitive warfare aimed against the Cuban people, the US citizens and the international public opinion."
+      },
+      {
+        "id": "q2",
+        "passage": "p1",
+        "text": "It is characterized by its gross and brazen attempts to interfere in the internal affairs of Cuba, which is another international crime."
+      },
+      {
+        "id": "q3",
+        "passage": "p1",
+        "text": "In a futile attempt to substantiate such an assertion, the US government inundates its huge communication platforms with false claims using the spokespersons and publications it hires, taking advantage of the increasing control exercised by its government over them."
+      }
+    ],
+    "framing_evidence": {
+      "conflict_security": [
+        "q1"
+      ],
+      "targeted": [
+        "q1",
+        "q3"
+      ],
+      "sovereignty": [
+        "q2"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [
+      "the US government"
+    ],
+    "notes": "'Media and cognitive warfare' and 'interfere in the internal affairs' are the statement's own terms. The false claims are said to concern the US characterisation of Cuba as a threat to US national security."
+  },
+  {
+    "iso": "SLV",
+    "country": "El Salvador",
+    "relevance": "none",
+    "relevance_reason": "'false' occurs only in 'That would be false', about claiming to have resolved all problems; no information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine translation."
+  },
+  {
+    "iso": "ETH",
+    "country": "Ethiopia",
+    "relevance": "none",
+    "relevance_reason": "'lies' occurs only as a verb ('their true strength lies not in the domination of others'); no information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN transcript."
+  },
+  {
+    "iso": "GAB",
+    "country": "Gabon",
+    "relevance": "passing",
+    "relevance_reason": "Disinformation is named once in a list of digital risks; the next sentence attributes all these abuses jointly to the absence of an international legal framework, without developing disinformation specifically.",
+    "summary": "Lists disinformation among the risks of digital transformation and says the absence of an efficient international legal framework gives these abuses free rein, threatening States' security and citizens' fundamental rights.",
+    "framings": [
+      "platforms_governance",
+      "conflict_security"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "While it is true that digital transformation offers considerable opportunities, it nevertheless entails risks: violations of privacy, disinformation, cybercrime, as well as the irresponsible use of emerging technologies."
+      },
+      {
+        "id": "q2",
+        "passage": "p1",
+        "text": "The absence of an efficient international legal framework gives free rein to all these abuses, posing a direct threat to the security of our States and to the fundamental rights of citizens."
+      }
+    ],
+    "framing_evidence": {
+      "platforms_governance": [
+        "q2"
+      ],
+      "conflict_security": [
+        "q2"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine translation. Close call with substantive. The statement continues (para. 28, outside the passage) that Gabon 'has had to undertake more appropriate and secure regulation of the digital sector and of artificial intelligence through temporary, proportionate measures' - an action that could not be recorded because it is not in the extracted passage; an analyst may wish to widen the extract."
+  },
+  {
+    "iso": "HTI",
+    "country": "Haiti",
+    "relevance": "none",
+    "relevance_reason": "'lies' occurs only as a verb ('The response to this crisis in Haiti lies in'); no information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine translation."
+  },
+  {
+    "iso": "IRL",
+    "country": "Ireland",
+    "relevance": "none",
+    "relevance_reason": "'conspiracy theory' is used rhetorically to stress that the intent described is the openly stated position of Israel's Prime Minister; not about information integrity.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "ISR",
+    "country": "Israel",
+    "relevance": "central",
+    "relevance_reason": "Information is framed as an 'eighth front' of the war, and accusations of lies against Israel and Jews recur across several passages (p2, p4, p5, p7).",
+    "summary": "Calls a 'war for truth' the eighth front of Israel's war; accuses foreign countries, first Qatar and now Turkey, of spreading lies and anti-Semitic lies about Israel, and links such lies to threats against Jews in New York.",
+    "framings": [
+      "conflict_security",
+      "targeted",
+      "hate_cohesion"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "But there's an eighth front to this war. It's the war for truth."
+      },
+      {
+        "id": "q2",
+        "passage": "p2",
+        "text": "Several foreign countries have spent untold billions to spread lies about my country. The first to do so was Qatar."
+      },
+      {
+        "id": "q3",
+        "passage": "p2",
+        "text": "now the latest country to become a super spreader of anti-Semitic lies is Turkey."
+      },
+      {
+        "id": "q4",
+        "passage": "p7",
+        "text": "The lies you and other anti-Semites spread about the Jews and the Jewish state have real consequences. In New York, Jews are threatened on the way to synagogue."
+      }
+    ],
+    "framing_evidence": {
+      "conflict_security": [
+        "q1"
+      ],
+      "targeted": [
+        "q2",
+        "q4"
+      ],
+      "hate_cohesion": [
+        "q3",
+        "q4"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [
+      "Several foreign countries",
+      "Qatar",
+      "toxic media outlets like Al Jazeera",
+      "Turkey",
+      "Tyrants the world over",
+      "all those that are spreading these lies about my country",
+      "the office of the anti-Semitic mayor of New York",
+      "you and other anti-Semites"
+    ],
+    "notes": "UN transcript. The 'you' in p7 is addressed to Mamdani, named at the start of p7; p5 says some of those spreading lies 'sit in this hall'. p2 says Qatar funded 'toxic media outlets like Al Jazeera' to 'brainwash young minds to hate Israel, hate America, hate the West'. Not used for framing: p8 says the Iranian regime spends 'millions and billions of dollars censoring the internet' and presents Starlink as a way to 'access truth' (a possible media_freedom reading); p3 says Erdogan 'jails journalists'; p1 says certain attacks are not 'covered in the international press or in the social media'. No commitments: leaving a Starlink device for the Iranian delegation is a gesture, not an information-integrity commitment."
+  },
+  {
+    "iso": "JPN",
+    "country": "Japan",
+    "relevance": "substantive",
+    "relevance_reason": "One full sentence makes a specific point - an urgent need for measures against non-factual information and propaganda - set within the statement's discussion of AI challenges.",
+    "summary": "In a paragraph on challenges from AI, including to national security, says measures are urgently needed to tackle the spread of information not based on facts and of propaganda.",
+    "framings": [
+      "ai_tech"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "Whilst advances in AI bring tremendous opportunities for humanity, they also pose challenges, including those related to national security. We also urgently need measures to tackle the spread of information not based on facts, as well as the spread of propaganda."
+      }
+    ],
+    "framing_evidence": {
+      "ai_tech": [
+        "q1"
+      ]
+    },
+    "commitments": [
+      {
+        "id": "c1",
+        "passage": "p2",
+        "text": "We also urgently need measures to tackle the spread of information not based on facts, as well as the spread of propaganda.",
+        "type": "call",
+        "theme": "ai_governance"
+      }
+    ],
+    "attributed_to": [],
+    "notes": "Close call on commitments. The same paragraph reports that Japan launched the 'Hiroshima AI Process' (a code of conduct to govern generative AI), is co-creating a 'safe, secure and trustworthy AI' ecosystem, and intends to host an AI Summit. These are AI-governance actions the text does not explicitly tie to disinformation, so they are not recorded as information-integrity commitments. The ai_tech framing rests on the disinformation sentence's placement inside the AI paragraph ('We also'). The call's theme (ai_governance) follows that context; the 'measures' are unspecified."
+  },
+  {
+    "iso": "JOR",
+    "country": "Jordan",
+    "relevance": "adjacent",
+    "relevance_reason": "Journalists are said to be targeted amid settler and military violence against Palestinians - safety of journalists in a conflict, not information integrity as such.",
+    "summary": "Says Israeli soldiers have targeted international journalists 'who are trying to say the truth', within a passage on settler violence against Palestinians.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "They have targeted international journalists who are trying to say the truth."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN transcript."
+  },
+  {
+    "iso": "MYS",
+    "country": "Malaysia",
+    "relevance": "adjacent",
+    "relevance_reason": "Journalists appear only as casualties in Gaza (codebook: journalists killed in a war).",
+    "summary": "Lists journalists among those killed in Gaza, alongside children, families, medics and aid workers.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "We know how many children, families, medics, aid workers, and journalists have been slaughtered."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "MLI",
+    "country": "Mali",
+    "relevance": "substantive",
+    "relevance_reason": "One full sentence makes a specific point - disinformation as a media form of terrorism of which 'our countries' are victims, with an attribution - though it is not developed further.",
+    "summary": "Says terrorism manifests in armed, economic and media forms, 'particularly through organized and systematic disinformation' of which 'our countries' are victims, attributing it to certain media 'nostalgic for a bygone colonial past'.",
+    "framings": [
+      "conflict_security",
+      "targeted"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Terrorism, fostered and supported, manifests itself in armed, economic and media forms, particularly through organized and systematic disinformation, of which our countries are victims on the part of certain media nostalgic for a bygone colonial past."
+      }
+    ],
+    "framing_evidence": {
+      "conflict_security": [
+        "q1"
+      ],
+      "targeted": [
+        "q1"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [
+      "certain media nostalgic for a bygone colonial past"
+    ],
+    "notes": "Machine translation of the delegation's PDF. The preceding sentence calls Ukraine 'only the visible part of the iceberg of the destabilization of our countries'; the statement does not say Ukraine spreads disinformation, so Ukraine is not in attributed_to. A sovereignty framing (colonial-nostalgic media) is arguable but not assigned. p2 (generative AI) is not about information integrity."
+  },
+  {
+    "iso": "NZL",
+    "country": "New Zealand",
+    "relevance": "none",
+    "relevance_reason": "'lies' occurs only as a verb ('where its comparative advantage lies'); no information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "PAK",
+    "country": "Pakistan",
+    "relevance": "passing",
+    "relevance_reason": "Hate speech is named once in a list of what Muslims face; the following sentence concerns religious hatred and violence broadly rather than speech or information.",
+    "summary": "Names hate speech among the forms of Islamophobia Muslims face, alongside discrimination and attacks on mosques, and says 'RSS-driven Hind-dut-va ideology' across its border is fanning religious hatred that leads to lynching and communal violence.",
+    "framings": [
+      "hate_cohesion"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "The alarming rise in Islamophobia is deeply worrying, as Muslims face hate speech, discrimination, attacks on mosques and desecration of the Holy Quran."
+      },
+      {
+        "id": "q2",
+        "passage": "p2",
+        "text": "Just across our border, RSS-driven Hind-dut-va ideology, is fanning religious hatred, leading to lynching, communal violence, attacks on places of worship and restrictions, upon religious freedom."
+      }
+    ],
+    "framing_evidence": {
+      "hate_cohesion": [
+        "q1",
+        "q2"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [
+      "RSS-driven Hind-dut-va ideology"
+    ],
+    "notes": "Close call between passing and substantive: q2 is a full sentence on 'fanning religious hatred', but it is about religious hatred and violence generally, not hate speech or incitement as information. The spelling 'Hind-dut-va' is as in the source. p1 ('external aggression from India under a false pretext') is a contested-claim reference, adjacent at most; p3 is a false positive ('lies' as a verb)."
+  },
+  {
+    "iso": "PAN",
+    "country": "Panama",
+    "relevance": "none",
+    "relevance_reason": "'polarize' and 'restore trust' refer to geopolitical fractures and public confidence in international organizations, not to information disorder.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN transcript."
+  },
+  {
+    "iso": "RUS",
+    "country": "Russia",
+    "relevance": "passing",
+    "relevance_reason": "'International information security' is flagged as a rising topic, with a position on where it should be discussed, but its content is not developed.",
+    "summary": "Flags 'international information security' as a topic coming to the fore and says the UN, not 'other narrow fora', should play the central role in those discussions.",
+    "framings": [
+      "sovereignty",
+      "un_multilateralism"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "Today, what's coming to the fore is the topic of international information security. Clearly, the UN should play a central role in these discussions, not other narrow fora."
+      }
+    ],
+    "framing_evidence": {
+      "sovereignty": [
+        "q1"
+      ],
+      "un_multilateralism": [
+        "q1"
+      ]
+    },
+    "commitments": [
+      {
+        "id": "c1",
+        "passage": "p2",
+        "text": "Clearly, the UN should play a central role in these discussions, not other narrow fora.",
+        "type": "call",
+        "theme": "un_frameworks"
+      }
+    ],
+    "attributed_to": [],
+    "notes": "UN transcript. The passage does not say whether 'international information security' means information content or ICT/cyber security; close call with adjacent. The next sentence cites the UN Convention against Cybercrime opened for signature in Hanoi 'at Russia's behest'; cybercrime is adjacent under the codebook, so it is not recorded as a commitment. p1 accuses 'the Ukrainian regime' of flagrant violations of 'the freedom of expression, information and worship' - a free-expression accusation (adjacent), not an accusation of spreading disinformation, so not in attributed_to."
+  },
+  {
+    "iso": "SLB",
+    "country": "Solomon Islands",
+    "relevance": "none",
+    "relevance_reason": "'access to information' refers to broadband coverage and the AI risks mentioned concern 'non-peaceful purposes'; p2 is the locative 'lies'. No information-integrity content.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "SYR",
+    "country": "Syria",
+    "relevance": "none",
+    "relevance_reason": "'falsehood' is used in a moral and Quranic sense ('Truth has come and falsehood has vanished'), not about information.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN transcript."
+  },
+  {
+    "iso": "TGO",
+    "country": "Togo",
+    "relevance": "adjacent",
+    "relevance_reason": "The passages concern Togo's initiative on how the world is represented in maps, including on digital platforms - accuracy of representation, related to but not information integrity as defined.",
+    "summary": "Asks Member States, the UN, regional organizations, scientific institutions and technology platforms to turn a resolution on how the world is represented into concrete action; concerns cartographic representation, not information disorder.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "We count on the continued mobilization of Member States, of the United Nations and its agencies, of regional organizations, of scientific institutions, and of technology platforms to translate this Resolution into concrete action."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine translation. Close call with passing. The full statement presents this as the 'Correct the Map' resolution (A/80/L.104), correcting a 'cartographic distortion' that diminishes Africa 'in the global collective imagination' and the perceptions it sustains 'in education, information and public action'. Coded adjacent because it is not about mis/disinformation, hate speech or manipulation."
+  },
+  {
+    "iso": "TUR",
+    "country": "Turkey",
+    "relevance": "substantive",
+    "relevance_reason": "Two consecutive sentences make a specific point - disinformation on social media as a threat to social peace - and a third extends the same risk to AI.",
+    "summary": "Calls the spread of disinformation on social media a threat that undermines social peace, says standing up for the truth matters more than ever, and says AI, increasingly difficult to control, poses the same risk.",
+    "framings": [
+      "hate_cohesion",
+      "ai_tech"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "Another threat that undermines social peace is the spread of disinformation on social media. Standing up for the truth has become more important today than ever before."
+      },
+      {
+        "id": "q2",
+        "passage": "p2",
+        "text": "We are also facing the same risk with artificial intelligence AI, which is becoming increasingly difficult to control."
+      }
+    ],
+    "framing_evidence": {
+      "hate_cohesion": [
+        "q1"
+      ],
+      "ai_tech": [
+        "q2"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN transcript. hate_cohesion is assigned for 'undermines social peace' (social cohesion), not for hate speech, which is not mentioned. 'Another threat' follows a sentence on protecting the family 'in spite of attacks from certain lobby groups', but no one is named as spreading disinformation. p1 ('techno polarization and digital hegemony') concerns the technology divide, not information integrity."
+  },
+  {
+    "iso": "UKR",
+    "country": "Ukraine",
+    "relevance": "adjacent",
+    "relevance_reason": "'Deception and tricks' describes how foreign nationals ended up in Russia's war - deceptive recruitment, comparable to fraud, not information integrity as such.",
+    "summary": "Says people from 47 countries, seen dying on the battlefield, ended up in Russia 'through deception and tricks'; concerns deceptive recruitment of foreign nationals, not the information environment.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "And through the videos from our drones, we also see people dying on the battlefield who are not Russians, people from your countries, 47 countries, who ended up in Russia through deception and tricks."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN transcript. Close call with none."
+  },
+  {
+    "iso": "GBR",
+    "country": "United Kingdom",
+    "relevance": "central",
+    "relevance_reason": "A dedicated paragraph sets out the threat (Russian disinformation, election interference, AI amplification) and the UK's response, and distorted social media recurs in p3.",
+    "summary": "Describes an 'industrial scale assault' by hostile actors on the UK information environment, saying Russian agencies spread lies and disinformation, amplified far-right narratives and tried to interfere in the 2019 election; says AI will multiply the threat and pledges to help people strengthen resilience.",
+    "framings": [
+      "targeted",
+      "conflict_security",
+      "democracy",
+      "hate_cohesion",
+      "ai_tech",
+      "literacy_resilience"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "We have seen industrial scale assault by hostile actors on the information environment in the UK, and that of many of our allies. Russian agencies have used every means at their disposal to spread lies and disinformation and prey on people's fears."
+      },
+      {
+        "id": "q2",
+        "passage": "p2",
+        "text": "They've amplified far right narratives, and we have evidence that they tried to interfere with the 2019 general election. We also know that they have tried to stoke tensions and unrest in the wake of horrific events."
+      },
+      {
+        "id": "q3",
+        "passage": "p2",
+        "text": "On top of that, we have seen cyber attacks on companies and institutions, and we know that AI will multiply the threat."
+      },
+      {
+        "id": "q4",
+        "passage": "p2",
+        "text": "And we are going to help our people to strengthen their resilience, because faced with this information warfare, security starts in every home."
+      }
+    ],
+    "framing_evidence": {
+      "targeted": [
+        "q1"
+      ],
+      "conflict_security": [
+        "q1",
+        "q4"
+      ],
+      "democracy": [
+        "q2"
+      ],
+      "hate_cohesion": [
+        "q2"
+      ],
+      "ai_tech": [
+        "q3"
+      ],
+      "literacy_resilience": [
+        "q4"
+      ]
+    },
+    "commitments": [
+      {
+        "id": "c1",
+        "passage": "p2",
+        "text": "And we are going to help our people to strengthen their resilience, because faced with this information warfare, security starts in every home.",
+        "type": "pledge",
+        "theme": "education_literacy"
+      }
+    ],
+    "attributed_to": [
+      "hostile actors",
+      "Russian agencies",
+      "the Kremlin"
+    ],
+    "notes": "UN transcript. The passage also says 'The Kremlin spends around £1.3 billion each year on manipulating information' and lists bots, fake websites, falsified newspaper articles and forged branding of 28 British organisations including the BBC. Two neighbouring sentences ('We are going to face the new decade in a different way with our eyes wide open.' and 'We are going to be much prouder in standing up for our values and the rule of law.') are general statements of posture with no specific action and are not recorded as commitments. The pledge's theme is education_literacy as the nearest fit for 'resilience'; the statement goes on to tie resilience to lifting people's economic opportunities."
+  }
+]

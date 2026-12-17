@@ -1,0 +1,59 @@
+<!--{"title":"The 81st session","nav":"session81","desc":"Which delegations addressed misinformation, disinformation and hate speech at the 81st UN General Debate (2026), how they framed it, in their own words.","script":"session81.js"}-->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">81st session · September 2026</p>
+      <h1 style="font-size:clamp(38px,5.4vw,80px)">Who raised it, <em>and how</em></h1>
+      <p class="lede">A keyword count finds <b data-stat="kw">—</b> statements. Reading them finds <b data-stat="addr">—</b>, because delegations describe the problem in words no list anticipates: “information that appears real but is, in fact, fake”. Every reading below was made by an AI coder, re-read by an independent AI reviewer, and rests on quotations checked word for word against the statement, which each card links to.</p>
+    </div>
+    <aside class="hero-aside"><dl>
+      <div><dt>A central theme</dt><dd><span data-stat="central">—</span><small>a dedicated passage or more</small></dd></div>
+      <div><dt>A substantive point</dt><dd><span data-stat="substantive">—</span><small>at least one full sentence</small></dd></div>
+      <div><dt>In passing</dt><dd><span data-stat="passing">—</span><small>named in a list or a clause</small></dd></div>
+    </dl></aside>
+  </div>
+</section>
+
+<section style="padding-bottom:32px">
+  <div class="wrap">
+    <div class="controls" role="toolbar" aria-label="Filters">
+      <label class="ctl"><span>Depth</span><select id="f-rel">
+        <option value="addr">All who addressed it</option><option value="central">Central theme</option><option value="substantive">Substantive</option><option value="passing">In passing</option><option value="adjacent">Adjacent only</option></select></label>
+      <label class="ctl"><span>Framing</span><select id="f-frame"><option value="">Any framing</option></select></label>
+      <label class="ctl"><span>Region</span><select id="f-cont"><option value="">All regions</option></select></label>
+      <label class="ctl"><span>Group</span><select id="f-group"><option value="">All groups</option></select></label>
+      <label class="ctl"><span>Find</span><input type="search" id="f-q" placeholder="country or word" style="width:170px"></label>
+      <span class="ctl" style="margin-left:auto"><b id="f-count" class="num">—</b>&nbsp;shown</span>
+    </div>
+
+    <figure class="fig">
+      <div class="fig-head"><div><p class="fig-label">Fig. 5 — How it was framed</p>
+        <h2 class="fig-title">Each delegation that addressed it, against the twelve framings of the codebook</h2>
+        <p class="fig-sub">A filled mark means the statement frames information disorder that way, shown by a quotation. Columns are ordered by how often the framing occurs. Click a row to read the statement’s card.</p></div>
+        <div class="legend"><span class="key"><i class="sw" style="background:var(--s5)"></i>Central</span><span class="key"><i class="sw" style="background:var(--s4)"></i>Substantive</span><span class="key"><i class="sw" style="background:var(--s2)"></i>In passing</span></div></div>
+      <div class="chart" id="matrix"></div>
+      <div class="fig-foot"><span>Framings are not exclusive: a statement can frame the subject several ways.</span><span>Source: statements at gadebate.un.org, coded against the published codebook</span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">In their own words</p><h2>Who the statements say is spreading it</h2></div>
+      <p class="lede">Where a statement names the source of disinformation, propaganda or hate, it is recorded as the statement put it. These are claims made at the rostrum, not findings of this analysis.</p>
+    </div>
+    <div class="table-wrap"><table class="data" id="attrib"><thead><tr><th>Delegation</th><th>Names as the source</th><th>Framing</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">Statement by statement</p><h2>How each delegation addressed it</h2></div>
+      <p class="lede">Ordered by depth, then name. Highlighted words are the counted vocabulary. Open a card for every quotation and commitment, the reviewer’s verdict and a link to the statement itself.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div id="adjacent" style="margin-top:56px"></div>
+  </div>
+</section>

@@ -1,0 +1,63 @@
+<!--{"title":"Eighty years","nav":"timeline","desc":"How the UN General Debate's vocabulary of propaganda, disinformation, hate speech and information integrity changed from 1946 to 2026, term by term.","script":"timeline.js"}-->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker ochre">Eighty years</p>
+      <h1 style="font-size:clamp(38px,5.4vw,80px)">Six vocabularies, <em>one long argument</em></h1>
+      <p class="lede">Propaganda in the 1940s and 50s, a “new world information order” in the 70s and 80s, then a sudden modern lexicon of disinformation, hate speech and deepfakes. Each line below is a share of that year’s statements, on the same scale.</p>
+    </div>
+    <aside class="hero-aside"><dl>
+      <div><dt>Terms tracked</dt><dd><span data-stat="n_terms">—</span><small><span data-stat="n_zero">—</span> of them never used in any statement</small></dd></div>
+      <div><dt>Mentions found</dt><dd data-stat="mentions">—<small>each one readable on the Search page</small></dd></div>
+    </dl></aside>
+  </div>
+</section>
+
+<section class="section first" style="padding-top:12px">
+  <div class="wrap">
+    <figure class="fig">
+      <div class="fig-head"><div><p class="fig-label">Fig. 2 — The six vocabularies</p>
+        <h2 class="fig-title">Share of statements using each vocabulary, 1946–2026, on a common scale</h2>
+        <p class="fig-sub">Small multiples share one y-axis, so the height of each panel can be compared with the others directly.</p></div></div>
+      <div class="grid cols-3" id="multiples" style="gap:28px 32px"></div>
+      <div class="fig-foot"><span><b>Read:</b> each line is the share of that year’s statements with at least one term from the vocabulary.</span><span>Source: UNGDC; gadebate.un.org</span></div>
+      <div id="multiples-table"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <figure class="fig">
+      <div class="fig-head"><div><p class="fig-label">Fig. 3 — Every term, every year</p>
+        <h2 class="fig-title">Statements using each term, by year</h2>
+        <p class="fig-sub">One row per term that has ever been used, grouped by vocabulary and ordered by first appearance. Darker means more delegations that year. Hover a cell for the count; click a row label to search its mentions.</p></div>
+        <div class="legend" id="strip-legend"></div></div>
+      <div class="chart" id="strip"></div>
+      <div class="fig-foot"><span>Terms never used in any statement (malinformation, information risk, harmful narratives, harmful information, the Global Principles) are listed on the Method page.</span><span>Source: UNGDC; gadebate.un.org</span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">Firsts</p><h2>The first time each word reached the rostrum</h2></div>
+      <p class="lede">The earliest statement in the corpus to use each term, quoted as it was spoken or translated. Several are older than the internet.</p>
+    </div>
+    <ol id="firsts" style="list-style:none;margin:0;padding:0;display:grid;gap:0"></ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <figure class="fig">
+      <div class="fig-head"><div><p class="fig-label">Fig. 4 — By region</p>
+        <h2 class="fig-title">Share of each region’s statements using the modern vocabulary, 2000–2026</h2>
+        <p class="fig-sub">Each panel is one region on a shared scale. Asia led in 2012 and 2017, Europe every year from 2018 to 2023, and the Americas in 2024 and 2025. In 2026 Europe led again, and Africa fell from 19% to 6%.</p></div></div>
+      <div class="grid" id="regions" style="grid-template-columns:repeat(5,minmax(0,1fr));gap:20px"></div>
+      <div class="fig-foot"><span><b>Checked:</b> Africa’s 2026 fall holds where the text is the delegation’s own. Among African delegations that published their own English text, 4 used the vocabulary in 2025 and none in 2026.</span><span>Source: UNGDC; gadebate.un.org</span></div>
+      <div id="regions-table"></div>
+    </figure>
+  </div>
+</section>

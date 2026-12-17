@@ -1,0 +1,859 @@
+{
+ "params": {
+  "from_year": 2015,
+  "window_chars": 400,
+  "min_statements": 6,
+  "seed": 81
+ },
+ "statements_scanned": 2322,
+ "windows": 326,
+ "top": [
+  {
+   "phrase": "disinformation campaigns",
+   "near": 10,
+   "statements": 10,
+   "corpus": 10,
+   "lift": 6.59
+  },
+  {
+   "phrase": "spread disinformation",
+   "near": 6,
+   "statements": 6,
+   "corpus": 6,
+   "lift": 6.59
+  },
+  {
+   "phrase": "discrimination and hate",
+   "near": 6,
+   "statements": 6,
+   "corpus": 6,
+   "lift": 6.59
+  },
+  {
+   "phrase": "conspiracy theories",
+   "near": 6,
+   "statements": 6,
+   "corpus": 9,
+   "lift": 6.01
+  },
+  {
+   "phrase": "digital platforms",
+   "near": 6,
+   "statements": 6,
+   "corpus": 13,
+   "lift": 5.48
+  },
+  {
+   "phrase": "hybrid threats",
+   "near": 6,
+   "statements": 6,
+   "corpus": 14,
+   "lift": 5.37
+  },
+  {
+   "phrase": "social networks",
+   "near": 9,
+   "statements": 8,
+   "corpus": 29,
+   "lift": 4.9
+  },
+  {
+   "phrase": "social media",
+   "near": 28,
+   "statements": 24,
+   "corpus": 105,
+   "lift": 4.68
+  },
+  {
+   "phrase": "freedom of speech",
+   "near": 8,
+   "statements": 8,
+   "corpus": 39,
+   "lift": 4.31
+  },
+  {
+   "phrase": "freedom of expression",
+   "near": 18,
+   "statements": 15,
+   "corpus": 106,
+   "lift": 4.03
+  },
+  {
+   "phrase": "critical infrastructure",
+   "near": 6,
+   "statements": 6,
+   "corpus": 54,
+   "lift": 3.42
+  },
+  {
+   "phrase": "foreign interference",
+   "near": 6,
+   "statements": 6,
+   "corpus": 67,
+   "lift": 3.11
+  },
+  {
+   "phrase": "new technologies",
+   "near": 13,
+   "statements": 10,
+   "corpus": 158,
+   "lift": 2.99
+  },
+  {
+   "phrase": "emerging technologies",
+   "near": 6,
+   "statements": 6,
+   "corpus": 73,
+   "lift": 2.99
+  },
+  {
+   "phrase": "democratic institutions",
+   "near": 8,
+   "statements": 7,
+   "corpus": 112,
+   "lift": 2.78
+  },
+  {
+   "phrase": "artificial intelligence",
+   "near": 35,
+   "statements": 30,
+   "corpus": 557,
+   "lift": 2.6
+  },
+  {
+   "phrase": "permanent member",
+   "near": 7,
+   "statements": 6,
+   "corpus": 140,
+   "lift": 2.27
+  },
+  {
+   "phrase": "many people",
+   "near": 6,
+   "statements": 6,
+   "corpus": 162,
+   "lift": 1.84
+  },
+  {
+   "phrase": "fundamental freedoms",
+   "near": 6,
+   "statements": 6,
+   "corpus": 168,
+   "lift": 1.78
+  },
+  {
+   "phrase": "across the world",
+   "near": 7,
+   "statements": 7,
+   "corpus": 274,
+   "lift": 1.3
+  },
+  {
+   "phrase": "international efforts",
+   "near": 6,
+   "statements": 6,
+   "corpus": 257,
+   "lift": 1.17
+  },
+  {
+   "phrase": "women and children",
+   "near": 6,
+   "statements": 6,
+   "corpus": 260,
+   "lift": 1.15
+  },
+  {
+   "phrase": "world health",
+   "near": 7,
+   "statements": 7,
+   "corpus": 312,
+   "lift": 1.11
+  },
+  {
+   "phrase": "peaceful coexistence",
+   "near": 6,
+   "statements": 6,
+   "corpus": 269,
+   "lift": 1.1
+  },
+  {
+   "phrase": "world health organization",
+   "near": 6,
+   "statements": 6,
+   "corpus": 273,
+   "lift": 1.08
+  },
+  {
+   "phrase": "health organization",
+   "near": 6,
+   "statements": 6,
+   "corpus": 282,
+   "lift": 1.04
+  },
+  {
+   "phrase": "carried out",
+   "near": 6,
+   "statements": 6,
+   "corpus": 287,
+   "lift": 1.01
+  },
+  {
+   "phrase": "one another",
+   "near": 6,
+   "statements": 6,
+   "corpus": 300,
+   "lift": 0.95
+  },
+  {
+   "phrase": "peace and prosperity",
+   "near": 6,
+   "statements": 6,
+   "corpus": 310,
+   "lift": 0.9
+  },
+  {
+   "phrase": "civil society",
+   "near": 8,
+   "statements": 8,
+   "corpus": 423,
+   "lift": 0.87
+  },
+  {
+   "phrase": "armed conflicts",
+   "near": 6,
+   "statements": 6,
+   "corpus": 320,
+   "lift": 0.85
+  },
+  {
+   "phrase": "mutual respect",
+   "near": 7,
+   "statements": 7,
+   "corpus": 376,
+   "lift": 0.84
+  },
+  {
+   "phrase": "security and stability",
+   "near": 8,
+   "statements": 8,
+   "corpus": 442,
+   "lift": 0.8
+  },
+  {
+   "phrase": "coronavirus disease",
+   "near": 6,
+   "statements": 6,
+   "corpus": 375,
+   "lift": 0.63
+  },
+  {
+   "phrase": "human rights",
+   "near": 82,
+   "statements": 54,
+   "corpus": 5150,
+   "lift": 0.62
+  },
+  {
+   "phrase": "human dignity",
+   "near": 9,
+   "statements": 7,
+   "corpus": 572,
+   "lift": 0.6
+  },
+  {
+   "phrase": "effects of climate",
+   "near": 6,
+   "statements": 6,
+   "corpus": 385,
+   "lift": 0.59
+  },
+  {
+   "phrase": "around the world",
+   "near": 16,
+   "statements": 14,
+   "corpus": 1033,
+   "lift": 0.58
+  },
+  {
+   "phrase": "rights council",
+   "near": 6,
+   "statements": 6,
+   "corpus": 390,
+   "lift": 0.57
+  },
+  {
+   "phrase": "human rights council",
+   "near": 6,
+   "statements": 6,
+   "corpus": 390,
+   "lift": 0.57
+  }
+ ],
+ "seeds_dropped": [
+  "hate speech",
+  "fake news",
+  "misinformation and disinformation",
+  "false information",
+  "false narratives",
+  "false narrative"
+ ],
+ "candidates": {
+  "foreign_interference": {
+   "pattern": "\\bforeign\\s+interference\\b",
+   "statements": 615,
+   "occurrences": 757,
+   "sample": [
+    {
+     "country": "Argentina",
+     "year": 1946,
+     "left": "the end. But all this is exclusively our own history, and although we certainly cannot deny anyone the right to pass judgment upon us, to applaud our wise actions and blame our mistakes, we do not and never shall allow",
+     "match": "foreign interference",
+     "right": "in any matter concerning the right of our people to decide their own destiny inside the boundaries of the territory which fate has given us. From the time they achieve their independence, nations are sovereign States, e",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Iceland",
+     "year": 1959,
+     "left": "abuse, and even the spread of hatred among nations, and inside national societies, in view of the political and ideological conquest of one or other special world system. 93. Each nation must be allowed to be free from",
+     "match": "foreign interference",
+     "right": "and to model their lives and future according to the desire of the people themselves. It strikes me that an ensuring and firm token of a better atmosphere in world affairs would be if the General Assembly were invited t",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Sudan",
+     "year": 1966,
+     "left": "ree all over the continent of Africa. 203. We have chosen in our country to be the masters of our own destiny and hence our support and defence of the right of all peoples to self-determination, and our rejection of",
+     "match": "foreign interference",
+     "right": "that detracts from the full and unfettered exercise of national sovereignty. We consequently believe in maintaining neutrality in our relations with the Eastern and Western blocs. Our neutrality, in its positive aspect,",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Cambodia",
+     "year": 1972,
+     "left": "itory on the basis of the Geneva Agreements of 1954 and in accordance with the joint communique in May 1970 at the Djakarta Conference on Cambodia. The Khmer problems will be solved by the Khmers themselves, without any",
+     "match": "foreign interference",
+     "right": ". 173. The situation in the Khmer Republic is a typical case of foreign aggression, open and blatant, against a people that has not crossed its frontiers by one millimeter to threaten any other country or attack it. 174.",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Turkey",
+     "year": 1973,
+     "left": "y undue foreign influence was not to be tolerated, the orderly social and economic development of the national life depended nevertheless on the achievement of a climate of peace in both internal and external relations.",
+     "match": "Foreign interference",
+     "right": "should be supplanted by co-operation, hostility should give way to friendship, and peace should prevail both at home and in the world. Those principles are enshrined in the Charter of our Organization. 76. Those same pr",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Cambodia",
+     "year": 1973,
+     "left": ", of article 20 of the Paris Agreement of 27 January 1973; second, immediate withdrawal from Khmer territory of all foreign troops, their arms and munitions, to enable the Khmer people to settle its own problems without",
+     "match": "foreign interference",
+     "right": "and free from any outside pressure; third, reactivation of the International Commission for Supervision and Control set up under the Geneva agreements of 1954 to supervise the strict application of article 20 of the Par",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Yugoslavia",
+     "year": 1974,
+     "left": "sacrifices and suffering of the population of the Republic of Cyprus. 124. The independent and non-aligned Republic of Cyprus is, after Chile, the second non-aligned country within a year to fall victim to inadmissible",
+     "match": "foreign interference",
+     "right": "in internal affairs and to the policy of force. We view these events as dangerous attacks on the policy of non-alignment as a whole following the Fourth Conference of Heads of State or Government of Non-Aligned Countrie",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Yemen (Democratic)",
+     "year": 1975,
+     "left": "ations is indeed deplorable. In spite of that, however, we are happy to see the legitimate Government of Cambodia take its seat here among us after a long and bitter struggle against the activities of foreign agents and",
+     "match": "foreign interference",
+     "right": "in that country's internal affairs. Mr. Erdembileg (Mongolia), Vice-President, took the Chair. 121. The General Assembly is holding its thirtieth session in the light of positive political events in various parts of the",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Cuba",
+     "year": 1976,
+     "left": "ized in support of full respect for the rights of the Caribbean peoples. After many centuries of colonialist and imperialist outrages, the time has come for those peoples to determine their own destinies freely, without",
+     "match": "foreign interference",
+     "right": ". That demand is expressed today particularly in their call for unrestricted respect for the independence, sovereignty, self-determination and territorial integrity of Guyana, Jamaica and other States of the region. It i",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Argentina",
+     "year": 1979,
+     "left": "the pacific settlement of disputes. 306. But Latin America, in spite of its own organization and uniqueness, is part of a world reality and, like other regions, is exposed today to fluctuations in international policy,",
+     "match": "foreign interference",
+     "right": ", compromises arrived at outside it and the consequences of a generalized economic crisis that is already showing its menacing traits. 307. We are aware of the growing interdependence of nations and of the unity of the l",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Yemen",
+     "year": 1979,
+     "left": "o communities constituting the people of Cyprus. 63. With regard to the Korean question, my delegation reiterates its firm position that the Korean people must be entirely free to unite North and South Korea without any",
+     "match": "foreign interference",
+     "right": "or pressure, in accordance with the three principles set forth in the joint Declaration of the two parties of 4 July 1972, namely independence, peaceful reunification and great national unity. 64. The arms race and the",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Mali",
+     "year": 1979,
+     "left": "hat the lucidity, courage and age-old wisdom which characterize those peoples and which allowed them to emerge victorious from even greater trials, will help them to solve the problems that have been created by untimely",
+     "match": "foreign interference",
+     "right": "in their affairs—which seeks to prevent them from freely achieving economic, social and cultural development. 83. After this review of the international realities, it is inevitable that we note that all these areas of t",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Syria",
+     "year": 1980,
+     "left": "ithdrawal of all foreign troops and for a dialogue between the two parties, in implementation of the North South Joint Communique signed in 1972,' in order to reunify the country peacefully and independently without any",
+     "match": "foreign interference",
+     "right": ". 13. The situation in Cyprus remains tense and calls for concern. We laud, in this connection, the efforts of the Secretary General, who was able to revive the negotiation process between the two communities, with a vie",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Bahrain",
+     "year": 1980,
+     "left": "igned country and non-intervention in its domestic affairs, and only if the people of Afghanistan are allowed to determine for themselves their form of government and their economic, political and social system, without",
+     "match": "foreign interference",
+     "right": ". 68. In South Africa, the white minority regime still pursues its policies of apartheid and racial discrimination by imposing unjust discriminatory laws against the black majority in that country. This has led again thi",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Somalia",
+     "year": 1981,
+     "left": "ates in calling for the withdrawal of all foreign forces and the restoration of sovereignty and neutrality to the people of Afghanistan. 29. The situation in Kampuchea is yet another example of the ominous trend towards",
+     "match": "foreign interference",
+     "right": "in the affairs of sovereign States and denial of the right to national independence. The recent International Conference on Kampuchea contributed constructive proposals for negotiations on a number of issues. We hope th",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Colombia",
+     "year": 1981,
+     "left": "ndependence of any State. Those norms, to be sure, were in large part incorporated into the Charter of the United Nations on the initiative of the Latin American countries, which for many years lived under the threat of",
+     "match": "foreign interference",
+     "right": ", from the dreadful punitive expeditions organized by the great Powers to cancel sometimes insignificant debts to their nationals, to the old and scandalous international trickery aimed at distorting the will of peoples",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Somalia",
+     "year": 1983,
+     "left": "ion will include the resolution of the tragic refugee problem in an honourable and humanitarian way, with the withdrawal of Soviet forces from Afghanistan, to enable the Afghan people to decide on their future free from",
+     "match": "foreign interference",
+     "right": ". We regret that in Democratic Kampuchea too the aspirations of the people to national independence continue to be obstructed by foreign intervention and that this situation has escalated regional tensions. We hope that",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Rwanda",
+     "year": 1983,
+     "left": "n settle their domestic issues in full sovereignty, that crisis persists. 90. In South-East Asia, the tragedy which the people of Kampuchea have suffered for almost five years is also continuing, against the backdrop of",
+     "match": "foreign interference",
+     "right": "which may well touch off the entire region. 91. Rwanda believes that in the case of both the Afghan crisis and the question of Kampuchea the solution is to be found in respect for the sovereignty of States and non-inter",
+     "label": "sovereignty"
+    },
+    {
+     "country": "El Salvador",
+     "year": 1984,
+     "left": "emocracy in our country; in support of our desire for the juridical equality of States, non-intervention in the internal affairs of States, and the self-determination of peoples; in support of our vigorous opposition to",
+     "match": "foreign interference",
+     "right": "and any kind of political, economic, juridical or ideological pressure exerted by one nation upon another. 16. The crisis is worsening because of the grave situation in Central America: the imbalances in the internation",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Sierra Leone",
+     "year": 1985,
+     "left": "in a firm stance in calling for the total withdrawal of all foreign troops from Afghanistan and Kampuchea and for their peoples to be given an opportunity to choose their own governments and build their future free from",
+     "match": "foreign interference",
+     "right": ". We must remember that freedom is indivisible. A loss of freedom anywhere is a threat to freedom everywhere. A call for the freedom of any people must be supported by a call for the freedom of all people. We cannot and",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Equatorial Guinea",
+     "year": 1986,
+     "left": "he withdrawal of foreign forces from Afghanistan can guarantee the Afghan people their inalienable right to self-determination and to choose the economic and political system most conducive to their interests, free from",
+     "match": "foreign interference",
+     "right": "or influence. The efforts of the United Nations Secretary-General to find a peaceful solution that will facilitate the return of the Afghan refugees to their homeland should therefore be supported in order to establish",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Afghanistan",
+     "year": 1986,
+     "left": "erest of all Cypriots. We also support the proposals of the Government of the Democratic People's Republic of Korea for the peaceful reunification of Korea on the basis of the free will of the Korean people, without any",
+     "match": "foreign interference",
+     "right": ". We reiterate our loyalty to the cause of all national liberation movements and our support for the restitution of territories under colonial or alien occupation to the sovereignty of their respective nations. The scope",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Honduras",
+     "year": 1987,
+     "left": "s from Afghanistan, full respect for Afghanistan's political independence, sovereignty and territorial integrity, and the adoption of measures guaranteeing the right of the Afghan people to decide its own future without",
+     "match": "foreign interference",
+     "right": ", as well as on the return of Afghan refugees to their homes. In view of the unfortunate events recently experienced by the Government of the Philippines, we express our hope that peace and harmony will return to that co",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Sri Lanka",
+     "year": 1987,
+     "left": "etermine their political destiny without outside interference, pressures, subversion or coercion. Sri Lanka supports the desire of the Korean people to reunify their homeland peacefully, through direct dialogue, without",
+     "match": "foreign interference",
+     "right": "and in conformity with the principles of the North-South Statement of 4 July 1972. Foreign troops have occupied a portion of the Republic of Cyprus, bringing about a de facto division of the island and exacerbating the",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Gabon",
+     "year": 1988,
+     "left": "regard to the situation in Afghanistan, Gabon endorses the principle of the right of the Afghan people to decide for itself the form of its own government and to choose its economic, political and social system without",
+     "match": "foreign Interference",
+     "right": ". My country welcomes all the efforts and initiatives that have resulted in the withdrawal of foreign troops from Afghan territory, thus helping to bring about the political solution of the situation in that State. We ar",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Niger",
+     "year": 1989,
+     "left": "he Korean people for peaceful reunification are yet to be realized. We strongly encourage the two parties to continue the contacts and the dialogue which they have begun with a view to the reunification of Korea without",
+     "match": "foreign interference",
+     "right": ". In regard to Cyprus we are pleased with the efforts made by the Secretary-General through his Special Representative. The independence, sovereignty and territorial integrity of the island must be guaranteed and its nat",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Mali",
+     "year": 1989,
+     "left": ", known as the Jakarta Pounds, and the recent international peace conference on Cambodia in Paris have harmonized the positions of the parties with a view to a negotiated settlement of the Cambodian question without any",
+     "match": "foreign interference",
+     "right": ". In the Korean peninsula, the resumption of talks will undoubtedly contribute to the peaceful settlement of the question, lb that end, we support the efforts made by the Korean people towards peaceful reunification thro",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Syria",
+     "year": 2013,
+     "left": "mmodate every sector of Syrian society, including those who have been deceived and beguiled onto the wrong path. We in Syria place no bets on any party but the Syrian people, all of whom are determined to reject all",
+     "match": "foreign interference",
+     "right": "in their domestic affairs and to defeat the advocates of sectarianism, extremism and terrorism. In my country, State policies are firmly tied to the aspirations of the people. Ballot boxes for free and fair election",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Cuba",
+     "year": 2017,
+     "left": "f- determination and to ensure respect for their legitimate right to live in peace in their own territory. Cuba reaffirms its support for the quest for a peaceful and negotiated solution to the war in Syria, without any",
+     "match": "foreign interference",
+     "right": "and with full respect for its sovereignty and territorial integrity. Threats to international peace and security stemming from the expansion of NATO’s presence along the borders of Russia are on the rise. We continue to",
+     "label": "sovereignty"
+    },
+    {
+     "country": "Tunisia",
+     "year": 2023,
+     "left": "political agreement based on intra-Libyan dialogue, with the help of the United Nations, to preserve the unity, sovereignty and independence of Libya. We reiterate our rejection of any military solutions and any form of",
+     "match": "foreign interference",
+     "right": ", direct or indirect, in the internal affairs of Libya. Along the same lines, we call for convergence of United Nations and international efforts to achieve political solutions in both Syria and Yemen to put an end to th",
+     "label": "sovereignty"
+    }
+   ]
+  },
+  "false_claims": {
+   "pattern": "\\bfalse\\s+(claims?|accusations?|allegations?)\\b",
+   "statements": 62,
+   "occurrences": 64,
+   "sample": [
+    {
+     "country": "Egypt",
+     "year": 1957,
+     "left": "has by now rumbled down and screeched into nothing at all. That clamour began in perfect conformity to the usual pattern which bears the unmistakable mark of its own artificiality. Suddenly, and out of a clear sky, one",
+     "match": "false accusation",
+     "right": "after another was levelled at Syria; in quick succession one threat followed another, from various capitals, on the road to Damascus; and Syria was depicted as the irrepressible and irresponsible knight-errant of the Mi",
+     "label": "dispute"
+    },
+    {
+     "country": "Portugal",
+     "year": 1960,
+     "left": "inent they live on, avoiding as much as possible requesting foreign assistance; and this, in part, because we do not wish to harm or hinder the more pressing needs of others. 7. When we are victims of unjust attacks and",
+     "match": "false accusations",
+     "right": ", generally coming from forces dedicated to subversion and international agitation — or inspired by ill-founded and illegitimate claims — or even from parties who have not yet understood that the ancient Portuguese natio",
+     "label": "dispute"
+    },
+    {
+     "country": "Albania",
+     "year": 1964,
+     "left": "in the Gulf of Tonkin and since then, even in the last few days, its military aircraft and warships have been continuing their provocation and committing real acts of war against the Democratic Republic of Viet-Nam. Its",
+     "match": "false allegations",
+     "right": "that the Democratic Republic of Viet-Nam is intervening in the domestic affairs of South Viet-Nam are as ridiculous as the statements made here by certain speakers who alleged that the Democratic Republic of Viet-Nam is",
+     "label": "dispute"
+    },
+    {
+     "country": "Sudan",
+     "year": 1969,
+     "left": "uth Viet-Nam and is true of the Chung Hee Park régime in South Korea; it is certainly the case in many other parts of the world. 51. In South Korea the United States has supported its presence by advancing the palpably",
+     "match": "false claim",
+     "right": "that its armed forces are there to deter aggression. It should be obvious that that is a bogus claim, since it is the very presence of foreign troops in South Korea that has been the major source of tension in the area,",
+     "label": "dispute"
+    },
+    {
+     "country": "Saudi Arabia",
+     "year": 1969,
+     "left": "in Palestine and the Middle East, motivated by religious sentiments and not by false political claims, they would have lived at peace with the Semitic indigenous people of Palestine. Instead, they invaded the land with",
+     "match": "false claims",
+     "right": "and intimidated the whole population by crimes such as those perpetrated in Deir Yassin and other localities. When these usurping Zionists suspected that Count Bernadotte might level some criticism at them for their das",
+     "label": "dispute"
+    },
+    {
+     "country": "Turkey",
+     "year": 1974,
+     "left": "thout that, we shall never be so simpleminded as to believe what we are told here. And I shall continue to wait for the answer to my proposal from the Greek leaders. 158. I have not, however, finished correcting all the",
+     "match": "false allegations",
+     "right": "and baseless charges made by my colleague. I reserve the right to do so when we speak on this matter before the General Assembly. My Greek colleague's speech, unfortunately, shows the nature of the atmosphere in which t",
+     "label": "dispute"
+    },
+    {
+     "country": "Libya",
+     "year": 1976,
+     "left": "naturally adverse to the common interests of the imperialist and Zionist circles, and, as a result of this, it is the target of a mad, defamatory propaganda campaign waged by these circles who rely on prevarications and",
+     "match": "false allegations",
+     "right": ". The imperialist and Zionist circles deliberately seek to distort the honorable image of the national liberation movements by confusing their struggle with individual acts that have nothing whatsoever to do with those m",
+     "label": "information"
+    },
+    {
+     "country": "Morocco",
+     "year": 1980,
+     "left": "s slightly in excess of 73,000 inhabitants. 112. The simple fact that approximately 68,000 inhabitants have at present been recorded in the towns and villages of Moroccan Sahara shows just how unworthy of credit are the",
+     "match": "false claims",
+     "right": "—emanating from Algiers—regarding representation of the populations of the Sahara. 113. Morocco would like solemnly to recall that the decolonization of its Saharan provinces was carried out in conditions which met all l",
+     "label": "dispute"
+    },
+    {
+     "country": "Cambodia",
+     "year": 1981,
+     "left": "th their usual tactics, the Hanoi expansionists believe that they can this time also exhaust the patience of the Governments that cherish peace and justice which are not intimidated by their threats or deceived by their",
+     "match": "false allegations",
+     "right": "and promises. They believe that perhaps the international community will simply grow tired and finally accept their occupation of Kampuchea as a fait accompli and thus release them from the implementation of the relevan",
+     "label": "dispute"
+    },
+    {
+     "country": "Israel",
+     "year": 1982,
+     "left": "ans in the camps at Beirut brought a wave of shock, outrage and revulsion in Israel. The perpetrators of this crime are well known. They were not Israeli. Nevertheless, there were manifestations of blind hatred and",
+     "match": "false accusations",
+     "right": "leveled at Israel from a number of quarters. Such actions are outrageous and deserve universal condemnation. 96. AH those who proceed along this path must realize that by such action they are weakening the chances o",
+     "label": "dispute"
+    },
+    {
+     "country": "Saudi Arabia",
+     "year": 1984,
+     "left": "oppression and terror, denying not only the legitimate rights of the Palestinian people but also their right to exist as an entity. Consequently, the Zionist aggression against the Arab States is continuing, despite the",
+     "match": "false claim",
+     "right": "that Israel will respond to just demands if it considers that the security it asks for has been realized. 148. The reality of the situation indicates otherwise. Israel still demonstrates through both its conduct of affa",
+     "label": "dispute"
+    },
+    {
+     "country": "Iraq",
+     "year": 1986,
+     "left": "ggression against a fellow State- then all States parties to the Treaty should use military force to put an end to the aggression. Iran also rejected these proposals, a fact which exposed yet age in the Iranian regime's",
+     "match": "false claims",
+     "right": "about the guarantees. Iran's rejection confirmed once again that the sole objective of its regime was to wage war, nothing but war. Those have been our attitudes and those of Iran. Our demands are clear and simple: we w",
+     "label": "dispute"
+    },
+    {
+     "country": "Qatar",
+     "year": 1988,
+     "left": "f-determination, to preservation of its national character and the full exercise of its national rights on the whole of its territory. The intifada and the new facts it brought to light have negated Israeli propaganda's",
+     "match": "false claims",
+     "right": "to democracy. The new facts expose Israel before the whole world and starkly underline its Fascist practices and expansionist policies expressed in such abhorrent measures as deportation, imprisonment without due proces",
+     "label": "borderline"
+    },
+    {
+     "country": "Iraq",
+     "year": 1988,
+     "left": "ave allied themselves with the Iranian regime throughout the war years and have used all means to ensure continuation of the war, which is considered a gain for Israel - those are the circles that are at the root of the",
+     "match": "false allegations",
+     "right": "spread against Iraq. We hope that those peace-loving States that have nothing to do with the motives and aims of those designs will not allow themselves to be lured into the snares of those who have planned that malicio",
+     "label": "borderline"
+    },
+    {
+     "country": "Saudi Arabia",
+     "year": 1992,
+     "left": "r appreciation and admiration for this role and to emphasize now, more than ever, the need for it to continue and be promoted, for we have noticed recently the return of the Iraqi regime to the pattern of threats and",
+     "match": "false claims",
+     "right": "regarding Kuwait in a manner that is reminiscent of that regime's declarations on the eve of its aggression against Kuwait. In so doing, it makes a mockery of its obligations under international treaties and resoluti",
+     "label": "dispute"
+    },
+    {
+     "country": "Kuwait",
+     "year": 1993,
+     "left": "3 (1993). The Iraqi regime must also meet other basic requirements, such as desisting from the false claims made by its official information apparatus which continues to describe Kuwait as part of Iraq and to make other",
+     "match": "false claims",
+     "right": "to so-called historical rights. The persistence of and increase in such falsehoods, which emanate from ranking officials of that regime, is a reversal of and retreat from acceptance of the essence of resolution 687 (199",
+     "label": "borderline"
+    },
+    {
+     "country": "Libya",
+     "year": 1996,
+     "left": "Uganda. It has also been reflected in its successful efforts at reconciling the Philippines and the Moro National Liberation Front. Raising what has become known as the Lockerbie crisis falls within the context of these",
+     "match": "false allegations",
+     "right": "and fabricated accusations. It confirms a fact that we have stated right from the beginning: that this is a premeditated, fabricated problem aimed at punishing the Libyan people for certain principles in which they beli",
+     "label": "dispute"
+    },
+    {
+     "country": "Iran",
+     "year": 1996,
+     "left": "ation of other countries in the same region of their inalienable right to acquire nuclear technology for peaceful purposes has become a cornerstone of the foreign policy of the very same State. 27 The dissemination of",
+     "match": "false allegations",
+     "right": "to instil fear and anxiety, the depiction of an imaginary enemy and the fanning of division and tension have often been employed as pretexts to justify an external military presence and intervention as well as mind-bogg",
+     "label": "information"
+    },
+    {
+     "country": "Congo",
+     "year": 1998,
+     "left": "o honour its commitments under the relevant provisions of Conventions of the Organization of African Unity and the United Nations 13 relating to refugees and displaced persons. Therefore, I must solemnly repudiate the",
+     "match": "false allegations",
+     "right": "by certain media of a supposed agreement between the Governments of the two Congos to transfer displaced Rwandans located in Congo (Brazzaville) to Congo (Kinshasa) so that they can participate in the war. The displaced",
+     "label": "information"
+    },
+    {
+     "country": "Syria",
+     "year": 2003,
+     "left": "already known, this danger is not confined to a particular region in the world, but can be found in many other regions. What is truly regrettable, however, is that some international quarters selectively choose to level",
+     "match": "false accusations",
+     "right": "against certain Arab and Islamic States, but not against others, while ignoring the Israeli arsenal of weapons of mass destruction, including nuclear, chemical and biological weapons. Also ignored have been the repeated",
+     "label": "dispute"
+    },
+    {
+     "country": "Bolivia",
+     "year": 2006,
+     "left": "s — not bosses, not owners of our natural resources. We understand perfectly well that an underdeveloped country needs investment. 06-52737 34 I would like to clear up for everyone a number of concerns and",
+     "match": "false accusations",
+     "right": ". If the Bolivian State exercises its property rights over natural resources such as natural gas, hydrocarbons and petroleum, we will not expel anyone or confiscate anything. Investors will be respected; indeed, they",
+     "label": "dispute"
+    },
+    {
+     "country": "Zimbabwe",
+     "year": 2008,
+     "left": "fer such undeserved emasculation and disgraceful abuse? And where is the protection of small and innocent countries like mine from threatened and real acts of aggression and punitive acts, often based on completely",
+     "match": "false allegations",
+     "right": "of violations of the rule of law, democracy or human rights? By the way, those who falsely accuse us of those violations are themselves international perpetrators of genocide and mass destruction. The innocent mas",
+     "label": "dispute"
+    },
+    {
+     "country": "Armenia",
+     "year": 2011,
+     "left": "dangerously, Armenophobic ideas are spreading among the young Azeri generation, imperilling the future of peaceful coexistence. By denying and destroying all things Armenian, Baku stubbornly continues to disseminate",
+     "match": "false accusations",
+     "right": "against Armenia, Nagorno Karabakh and Armenians at all levels everywhere, including here, within the framework of the United Nations. Azerbaijan’s propaganda machine continues to regularly bombard the international",
+     "label": "borderline"
+    },
+    {
+     "country": "Iran",
+     "year": 2014,
+     "left": "ng the life of a human being is akin to killing all humankind. I am astonished that those murderous groups call themselves Islamic. What is more astonishing is that the Western media, in line with them, repeat that",
+     "match": "false claim",
+     "right": ", which provokes the hatred of all Muslims. Muslim people, who daily recall their God as merciful and compassionate and have learned the lessons of kindness and empathy from their Prophet’s teachings, see such defama",
+     "label": "information"
+    },
+    {
+     "country": "Bahrain",
+     "year": 2015,
+     "left": "sary to the organization of the Hajj and Umrah and their rites. Anyone who denies that fact ignores the scope of the responsibilities that the sisterly Kingdom of Saudi Arabia discharges so ably. We strongly deplore the",
+     "match": "false allegations",
+     "right": "made by President Hassan Rouhani of the Islamic Republic of Iran in his statement before the General Assembly (see A/70/PV.13) and reject any offense against or belittling of the tremendous efforts made over the years b",
+     "label": "dispute"
+    },
+    {
+     "country": "Palestine",
+     "year": 2017,
+     "left": "issues that in fact are caused by its colonial policies. While we continue to call — as does the international community — for an end to the Israeli occupation of our State’s territory, Israel incites trouble and makes",
+     "match": "false accusations",
+     "right": ", pretends that there is no Palestinian partner and imposes unreasonable, obstructive conditions. Israel is well aware, as we all are, that its occupation breeds provocations and violence. Its military occupation of our",
+     "label": "dispute"
+    },
+    {
+     "country": "India",
+     "year": 2018,
+     "left": ", using her right of reply, the representative of Pakistan displayed some photographs as proof of alleged human rights violations by India (see A/72/PV.22). The photographs turned out to be from another country. Similar",
+     "match": "false accusations",
+     "right": "have become part of its standard rhetoric. Each year, for the past five years, India has been arguing from this rostrum that lists are not enough if we want to check terrorists and their protectors. We need to bring t",
+     "label": "borderline"
+    },
+    {
+     "country": "Cuba",
+     "year": 2019,
+     "left": "gar slander that our country has between 20,000 to 25,000 troops in Venezuela and that Cuban imperialism controls it. Just few minutes earlier on the same day, from this rostrum, the President of Brazil read a script of",
+     "match": "false allegations",
+     "right": "drafted in Washington, which increased that shameless figure to around 60,000 Cuban troops in Venezuela (see A/74/PV.3). As part of its anti-Cuban obsession, the current United States Administration, echoed by Brazil, i",
+     "label": "dispute"
+    },
+    {
+     "country": "Libya",
+     "year": 2019,
+     "left": ", just as we have asked the Prosecutor of the International Criminal Court to speed up her investigations in that regard. The aggressor has tried to sway public opinion by saying that he is fighting terrorism. That is a",
+     "match": "false claim",
+     "right": ". It is the forces of the Government of National Accord, as part of the international coalition to combat terrorism, that have fought and defeated the terrorist organization Da’esh and liberated Sirte from its elements.",
+     "label": "borderline"
+    },
+    {
+     "country": "Sudan",
+     "year": 2026,
+     "left": "or the militia’s political wing, while fabricating accusations against the Sudanese Armed Forces, which are supported by regionally funded platforms belonging to the militia’s sponsors, promoting misleading information,",
+     "match": "false accusations",
+     "right": "and fabricated condemnations in order to undermine our valiant professional armed forces, which defended during the Second World War, fought with the Allies, and the best response was to plan for their destruction and i",
+     "label": "information"
+    }
+   ]
+  },
+  "incitement_to_violence": {
+   "pattern": "\\bincitement\\s+to\\s+violence\\b",
+   "statements": 7,
+   "occurrences": 7,
+   "sample": [
+    {
+     "country": "Czechoslovakia",
+     "year": 1953,
+     "left": "it is regarded as necessary to get Congress stirred up enough to produce a favourable vote.” 49. Mr. Dulles also referred in his statement to the peoples’ democracies. He said that he was not in favour of revolution or",
+     "match": "incitement to violence",
+     "right": ". The Czechoslovak delegation heard that statement with astonishment; Mr. Dulles’ words were in such flagrant contradiction with- facts that they were self-refuting. There is no one here who is not fully aware that the U",
+     "label": "subversion_war"
+    },
+    {
+     "country": "Argentina",
+     "year": 1967,
+     "left": "uestions are of such a serious nature that they have endangered world peace throughout the past year and are still doing so. I refer not only to the armed struggle going on in various parts of the world, but also to the",
+     "match": "incitement to violence",
+     "right": "and subversion which is trying to undermine the stability of the international order. It is true that the balance among the nations has always been precarious and unstable, but today there is more danger than ever that",
+     "label": "subversion_war"
+    },
+    {
+     "country": "France",
+     "year": 1969,
+     "left": "however encouraging these attempts may be, they are only a small consolation in the face of the international situation of this autumn of 1969, Everything that the Charter was intended to eliminate remains, be it war or",
+     "match": "incitement to violence",
+     "right": ", refusal to enter into discussion, contempt for human rights, or the fundamental injustice that we call underdevelopment. 66. Faced with this state of affairs, nations which, like mine and many others represented in th",
+     "label": "subversion_war"
+    },
+    {
+     "country": "Australia",
+     "year": 2012,
+     "left": "n of religious beliefs is never acceptable. Australia seeks to be an example of freedom for all faiths, and we support that in the wider world. However, our tolerance must never extend to tolerating religious hatred and",
+     "match": "incitement to violence",
+     "right": ". Whether such attitudes lead to attacks against members of religious minorities or diplomats or to attacks against houses of worship or diplomatic missions, the perpetrators of all such violence must be brought to justi",
+     "label": "hatred"
+    },
+    {
+     "country": "United Arab Emirates",
+     "year": 2013,
+     "left": "oach in its regional and international relations. However, we cannot conceal our deep concern at the recent events in the Arab region associated with sectarian strife, an escalation in terrorist attacks and growing",
+     "match": "incitement to violence",
+     "right": ", which, in turn, have given rise to extreme polarization in the region and among its peoples, severely impacting stability and development. In the Arab Gulf, we see how extremism and terrorism in the Kingdom of Bahr",
+     "label": "hatred"
+    },
+    {
+     "country": "Oman",
+     "year": 2023,
+     "left": "rnational community that is fair and has absolute respect for the dignity and rights of all human beings and for the religious and cultural values of States. In that context, my country rejects and condemns all acts of",
+     "match": "incitement to violence",
+     "right": ", hatred and discrimination based on religion or race. We call on the international community to adopt clear and explicit legislation that criminalizes such acts, which pose a threat to social peace and security and even",
+     "label": "hatred"
+    },
+    {
+     "country": "Iraq",
+     "year": 2023,
+     "left": "e Syrian territories. In the light of the continuing threat posed by the ability of terrorist organizations to recruit elements that threaten our security and target our countries, it is important to distinguish between",
+     "match": "incitement to violence",
+     "right": ", spreading hatred and attacks on the beliefs of others, on the one hand, and freedom of expression, on the other. The burning of the Holy Qur’an is a hate crime aimed at offending the beliefs of a quarter of the world’s",
+     "label": "hatred"
+    }
+   ]
+  }
+ }
+}

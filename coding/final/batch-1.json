@@ -1,0 +1,750 @@
+[
+ {
+  "iso": "AGO",
+  "country": "Angola",
+  "relevance": "adjacent",
+  "relevance_reason": "The Global Digital Compact is cited for the digital divide, infrastructure, cybersecurity and AI governance, and journalists appear only in a list of conflict victims; nothing concerns information integrity as such.",
+  "summary": "Angola said the Global Digital Compact opens prospects for cooperation on the digital divide, digital public infrastructure, cybersecurity and AI governance, without addressing information integrity.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p2",
+    "text": "In this regard, I consider that the Global Digital Compact opens new prospects for cooperation to bridge the digital divide, expand digital public infrastructure, promote training and innovation, strengthen cybersecurity and build more inclusive, secure and human-centred governance of artificial intelligence."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "p1 lists journalists among the victims of conflicts Angola condemns (adjacent: journalists harmed in war). The GDC remark is an appraisal, not a commitment, and is not linked to information integrity in the text."
+ },
+ {
+  "iso": "AUT",
+  "country": "Austria",
+  "relevance": "none",
+  "relevance_reason": "The only hit is 'the fastest algorithm', used about who should decide in world affairs (automated decision-making), not about information.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "BRB",
+  "country": "Barbados",
+  "relevance": "passing",
+  "relevance_reason": "Falsehoods and the distortion of truth are named as clauses in two lists of AI risks, and people no longer agreeing on the same facts as a clause in a list of obstacles; none is developed, so passing.",
+  "summary": "Barbados said AI can spread falsehoods faster than institutions can respond, listed the distortion of truth among AI's new risks, and spoke of growing obstacles between people who no longer agree on the same facts or trust the same institutions.",
+  "framings": [
+   "ai_tech",
+   "democracy"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p2",
+    "text": "And yet, these same extraordinary systems can just as quickly reproduce discrimination, widen surveillance, and spread falsehoods faster than institutions can respond."
+   },
+   {
+    "id": "q2",
+    "passage": "full",
+    "text": "Artificial intelligence is opening extraordinary possibilities in health, education, science and productivity, while also creating new risks of exclusion, exploitation, surveillance, and the distortion of truth."
+   },
+   {
+    "id": "q3",
+    "passage": "full",
+    "text": "And, increasingly, obstacles between nations, between communities and between people, who no longer agree on the same facts or trust the same institutions."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q1",
+    "q2"
+   ],
+   "democracy": [
+    "q3"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "q1's 'these same extraordinary systems' is AI; q2 (added at review, from outside the passages) names AI and 'the distortion of truth', so ai_tech no longer rests on context outside the quotes (rule 8.4). q3 (added at review, from the opening) supports democracy: loss of shared facts and trust in institutions. Three list-clause mentions: passing rather than substantive is a close call. Hosting the Independent International Scientific Panel on AI ('This is why…') follows the sentence on hierarchies of access and power, not the falsehoods clause, so it is not recorded as a commitment (rule 8.2); an analyst could read it otherwise. p1 'lies' is a false positive."
+ },
+ {
+  "iso": "BGR",
+  "country": "Bulgaria",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence presents media freedom, protection of journalists and reliable information as essential against growing disinformation; disinformation and hate speech are also listed twice elsewhere.",
+  "summary": "Bulgaria grouped disinformation with terrorism, radicalization and cyberthreats as challenges no country can meet alone, said it works on the Human Rights Council against hate speech, and called media freedom, journalists' protection and reliable information essential against growing disinformation.",
+  "framings": [
+   "conflict_security",
+   "hate_cohesion",
+   "media_freedom"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "The same principle must guide our response to terrorism, radicalization, disinformation and cyberthreats. No country can do this alone."
+   },
+   {
+    "id": "q2",
+    "passage": "p1",
+    "text": "As a member of the United Nations Human Rights Council in 2024-2026, Bulgaria is working for a public environment in which discrimination, racism, anti-Semitism and hate speech have no place."
+   },
+   {
+    "id": "q3",
+    "passage": "p1",
+    "text": "Freedom of the media, the protection of journalists and access to reliable information are an essential element of this environment, especially in the face of growing disinformation."
+   },
+   {
+    "id": "q4",
+    "passage": "p2",
+    "text": "There is no greater responsibility towards our peoples than to deliver to future generations a world in which cooperation is stronger than confrontation, dialogue stronger than hate speech, and peace stronger than war."
+   }
+  ],
+  "framing_evidence": {
+   "conflict_security": [
+    "q1"
+   ],
+   "hate_cohesion": [
+    "q2",
+    "q4"
+   ],
+   "media_freedom": [
+    "q3"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p1",
+    "text": "Bulgaria will continue to advocate this approach.",
+    "type": "pledge",
+    "theme": "international_cooperation"
+   },
+   {
+    "id": "c2",
+    "passage": "p1",
+    "text": "As a member of the United Nations Human Rights Council in 2024-2026, Bulgaria is working for a public environment in which discrimination, racism, anti-Semitism and hate speech have no place.",
+    "type": "action",
+    "theme": "un_frameworks"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "mt_pdf. c1's 'this approach' covers AI, outer space, terrorism, radicalization, disinformation and cyberthreats together (international law, institutions, cooperation), so it is broader than information integrity. Considered central (three separate mentions) but only one sentence is developed."
+ },
+ {
+  "iso": "BFA",
+  "country": "Burkina Faso",
+  "relevance": "passing",
+  "relevance_reason": "Manipulation via information technologies and AI is one item in a list of concerns, without development.",
+  "summary": "Speaking for the AES Confederation, Burkina Faso expressed concern, among development issues, over the malicious use of information technologies and artificial intelligence for purposes of manipulation and destabilization.",
+  "framings": [
+   "ai_tech",
+   "conflict_security"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "On the subject of development, the Confederation remains concerned by the worsening of climate vulnerabilities, the multiplication of humanitarian crises, and the malicious use of information technologies and artificial intelligence for purposes of manipulation and destabilization."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q1"
+   ],
+   "conflict_security": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "mt_pdf. The statement speaks in the name of the AES Confederation. No actor is named. conflict_security rests on 'destabilization' only; the item sits under 'development'."
+ },
+ {
+  "iso": "CHL",
+  "country": "Chile",
+  "relevance": "none",
+  "relevance_reason": "'false dilemma' (innovation vs responsibility) and 'resolved by an algorithm' concern AI policy, not information integrity.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "EGY",
+  "country": "Egypt",
+  "relevance": "none",
+  "relevance_reason": "Hits are 'lies' as a verb and 'polarization' in international politics ('policies of force and polarization'); nothing concerns information.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "FJI",
+  "country": "Fiji",
+  "relevance": "passing",
+  "relevance_reason": "Disinformation appears once as the last item in a list of global crises.",
+  "summary": "Fiji listed 'an information environment corroded by disinformation' among the crises the world faces, alongside geopolitical rivalry, armed conflict, climate crises and rapid technological change.",
+  "framings": [
+   "democracy"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "We face deepening geopolitical rivalry, armed conflict, climate and environmental crises, economic uncertainty, disrupted supply chains, rapid technological change, and an information environment corroded by disinformation."
+   }
+  ],
+  "framing_evidence": {
+   "democracy": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "Single list item. democracy is the nearest available framing and now rests on the quoted 'an information environment corroded by disinformation' (the shared information space of public debate), not on the session theme 'Restoring Trust', whose sentence was removed from the quote at review (rule 8.4). The framing is weak: the statement develops none."
+ },
+ {
+  "iso": "DEU",
+  "country": "Germany",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence states a specific mechanism and consequence: AI can erode trust by spreading information that appears real but is fake.",
+  "summary": "Germany said artificial intelligence has the potential to erode trust within societies by spreading information that appears real but is fake, one of several risks it listed for AI.",
+  "framings": [
+   "ai_tech",
+   "democracy"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "It has the potential to erode trust within our societies by spreading information that appears real but is, in fact, fake. A.I. can endanger the infrastructure that keeps our societies running."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q1"
+   ],
+   "democracy": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "One sentence in a statement largely about AI; 'It' is artificial intelligence (named in the statement just before the passage and as 'A.I.' in the next sentence). Close call between substantive and passing: it is one item in a list of AI risks, but it states a mechanism and a consequence."
+ },
+ {
+  "iso": "GHA",
+  "country": "Ghana",
+  "relevance": "adjacent",
+  "relevance_reason": "Media freedom is named as a national credential (press freedom in general), not in relation to information disorder.",
+  "summary": "Ghana described itself as a beacon of constitutional democracy, media freedom, the rule of law and peaceful transitions of power in Africa.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "Ghana remains an uncompromising beacon of constitutional democracy, media freedom, the rule of law, and peaceful transitions of power on the African continent."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "GUY",
+  "country": "Guyana",
+  "relevance": "none",
+  "relevance_reason": "'lies' is a verb ('lie beyond them', 'within every crisis lies'); false positive.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "ISL",
+  "country": "Iceland",
+  "relevance": "central",
+  "relevance_reason": "A dedicated paragraph on AI-enabled falsehoods and manipulation of public debate, plus attacks on independent media, science and facts raised separately.",
+  "summary": "Iceland said AI makes convincing falsehoods and manipulation of public debate easier, that free speech does not require passivity when foreign states or others spread falsehoods, and that leaders who deny or distort science should explain themselves; it cited attacks on independent media and facts.",
+  "framings": [
+   "ai_tech",
+   "democracy",
+   "health_climate_science",
+   "media_freedom"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "We see attacks on democratic institutions, independent media, science and facts in public debate."
+   },
+   {
+    "id": "q2",
+    "passage": "p2",
+    "text": "This revolution is changing how we work, communicate and receive information. It is also making it easier to produce convincing falsehoods and manipulate public debate."
+   },
+   {
+    "id": "q3",
+    "passage": "p2",
+    "text": "Freedom of speech is a fundamental right we must defend. But that does not require passivity when foreign states or other actors spread falsehoods, manipulate democratic processes or use AI to deceive citizens at unprecedented speed and scale."
+   },
+   {
+    "id": "q4",
+    "passage": "full",
+    "text": "The same commitment to facts and responsibility must guide us on climate change. Leaders who deny or distort science should explain themselves to island communities watching the sea rise around them."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q2",
+    "q3"
+   ],
+   "democracy": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "health_climate_science": [
+    "q1",
+    "q4"
+   ],
+   "media_freedom": [
+    "q1",
+    "q3"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p2",
+    "text": "Freedom of speech is a fundamental right we must defend.",
+    "type": "call",
+    "theme": "media_freedom"
+   },
+   {
+    "id": "c2",
+    "passage": "p2",
+    "text": "Governments, businesses and scientists must cooperate internationally to harness the benefits of AI while confronting its risks.",
+    "type": "call",
+    "theme": "ai_governance"
+   }
+  ],
+  "attributed_to": [
+   "foreign states or other actors",
+   "leaders who deny or distort science"
+  ],
+  "notes": "'This revolution' in q2 is artificial intelligence, named in the preceding sentence; q3 names AI. q4 (climate: 'Leaders who deny or distort science') was added at review from outside the passages and its actor added to attributed_to. Central vs substantive was a close call for the coder; with three separate places (attacks on facts, climate science, the AI paragraph) central holds. Foreign states manipulating democratic processes was framed democracy, not sovereignty (no sovereignty/non-interference language). 'And we need to move faster.' not recorded as a separate call."
+ },
+ {
+  "iso": "ITA",
+  "country": "Italy",
+  "relevance": "substantive",
+  "relevance_reason": "'Falsifying and manipulating reality will become easier.' is a full sentence of its own stating a specific risk of AI for information; under rule 8.6 a full sentence is substantive even within a run of risks (as for Germany's comparable sentence).",
+  "summary": "Italy said falsifying and manipulating reality will become easier, one of the risks it listed for the artificial intelligence revolution alongside entire professions disappearing or being transformed.",
+  "framings": [
+   "ai_tech"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p3",
+    "text": "Entire professions may disappear or be transformed. Falsifying and manipulating reality will become easier."
+   },
+   {
+    "id": "q2",
+    "passage": "full",
+    "text": "We stand at the dawn of a technological revolution that is already reshaping the way we live, work, produce and make decisions: the artificial intelligence revolution."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q1",
+    "q2"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "q1 does not name AI; q2 (added at review, the sentence that opens the paragraph containing q1) names 'the artificial intelligence revolution', so ai_tech rests on quoted text (rule 8.4). 'Hybrid attacks' (p1) and 'hybrid threats posed by Russia' (p2, linked to an attack on Leipzig Airport) do not mention information, so they were not coded and nothing was attributed. Close call substantive vs passing: one short sentence."
+ },
+ {
+  "iso": "JAM",
+  "country": "Jamaica",
+  "relevance": "adjacent",
+  "relevance_reason": "Governance of emerging technologies and the Global Digital Compact are cited for privacy, data integrity and responsible use, not for information integrity.",
+  "summary": "Jamaica said all countries require governance frameworks for emerging technologies that safeguard privacy and ensure data integrity, citing the Pact for the Future and the Global Digital Compact as foundations.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p2",
+    "text": "And all countries require governance frameworks that safeguard privacy and intellectual property, ensure data integrity and promote the ethical and responsible use of emerging technologies, without stifling innovation. The Pact for the Future, the Global Digital Compact and the ABAS provide important foundations."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "'data integrity' is not information integrity. 'ABAS' as in source. p1 'lies' is a false positive."
+ },
+ {
+  "iso": "LVA",
+  "country": "Latvia",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence makes a specific accusation — Russia spread blatant lies and made threats against Latvia and other democracies at the Security Council table (rule 8.6); AI as a tool for deception is also listed.",
+  "summary": "Latvia said AI in the wrong hands can become a tool for deception, and stated that Russia spread blatant lies and made threats against Latvia and other democracies at the Security Council.",
+  "framings": [
+   "ai_tech",
+   "targeted"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "Artificial intelligence offers enormous opportunities, but in the wrong hands it can also become a powerful tool for deception, disruption, and conflict."
+   },
+   {
+    "id": "q2",
+    "passage": "p3",
+    "text": "Even in this very building, at the Security Council table, we have heard Russia spread blatant lies and make threats against Latvia and other free and democratic countries."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q1"
+   ],
+   "targeted": [
+    "q2"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [
+   "Russia"
+  ],
+  "notes": "un_transcript_en (wording may be imperfect). p2 'hybrid threats' refers to fires at power stations and cyber attacks, not information. Raised from passing at review: q2 is a full sentence with a named actor, venue and target, not a clause in a list; still a close call."
+ },
+ {
+  "iso": "MHL",
+  "country": "Marshall Islands",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence expresses grave concern over efforts to spread disinformation in UN halls, and the next sentences specify the 'false narrative' and its claimed consequence.",
+  "summary": "The Marshall Islands expressed grave concern over efforts to spread dangerous disinformation in UN halls and, on Taiwan, warned of pressure to accept a 'false narrative' that resolution 2758 is a legal pretext for coercion or war.",
+  "framings": [
+   "un_multilateralism",
+   "targeted",
+   "conflict_security"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "The Marshall Islands expresses its grave concern over increased efforts to spread dangerous disinformation in these halls."
+   },
+   {
+    "id": "q2",
+    "passage": "p1",
+    "text": "We all will experience pressure to accept a false narrative, that UN General Assembly resolution 2758 somehow serves as a legal pretext under the UN Charter for coercion or war, impairing freedom of navigation in one of the world’s busiest shipping lanes."
+   }
+  ],
+  "framing_evidence": {
+   "un_multilateralism": [
+    "q1"
+   ],
+   "targeted": [
+    "q2"
+   ],
+   "conflict_security": [
+    "q2"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "No actor is named as spreading the disinformation, so attributed_to is empty. The substance is a dispute over Taiwan's status and resolution 2758 (on its own 'adjacent': a legal claim called false); the explicit concern about 'efforts to spread dangerous disinformation' lifts it. Close call substantive vs passing. targeted rests on 'We all will experience pressure'."
+ },
+ {
+  "iso": "MRT",
+  "country": "Mauritania",
+  "relevance": "adjacent",
+  "relevance_reason": "Warns against political exploitation of migration that feeds fear and threatens social cohesion (related to hate/cohesion), with no reference to information or speech.",
+  "summary": "Mauritania said migration requires a realistic response far removed from political exploitation that feeds fear, populism and closure and threatens the cohesion and stability of societies.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "Yet the expanding flows of migrants and their complexity require a realistic response, far removed from political exploitation that feeds fear, populism and closure, thereby threatening the cohesion and stability of societies."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "mt_pdf. Net hits were 'lies' as a verb. Adjacent rather than none because of the fear/cohesion point; close to none."
+ },
+ {
+  "iso": "MDA",
+  "country": "Moldova",
+  "relevance": "passing",
+  "relevance_reason": "Disinformation is one item in a list of interference Moldova faced, without development.",
+  "summary": "Moldova said that, as the Kremlin kept trying, it faced illicit financing, disinformation, cyberattacks and vote buying, and that Russia spent about two percent of Moldova's GDP trying to influence last year's election.",
+  "framings": [
+   "targeted",
+   "democracy"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "But the Kremlin kept trying. Moldova faced illicit financing, disinformation, cyberattacks and vote buying."
+   },
+   {
+    "id": "q2",
+    "passage": "p1",
+    "text": "Moldova faced illicit financing, disinformation, cyberattacks and vote buying. Russia spent the equivalent of roughly two percent of our GDP trying to influence last year's election."
+   }
+  ],
+  "framing_evidence": {
+   "targeted": [
+    "q1"
+   ],
+   "democracy": [
+    "q2"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [
+   "the Kremlin"
+  ],
+  "notes": "The disinformation sentence names no actor; the attribution to 'the Kremlin' rests on the sentence immediately before it ('But the Kremlin kept trying.'). Election interference framed democracy, not sovereignty."
+ },
+ {
+  "iso": "MCO",
+  "country": "Monaco",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence states that disinformation thrives in the current geoeconomic climate and undermines trust in institutions and in facts.",
+  "summary": "Monaco said disinformation thrives in the era of geoeconomics, undermining peoples' trust in their institutions and even in the truth of facts.",
+  "framings": [
+   "democracy"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "The private sector itself is asserting itself as an actor in power relations: we have entered the era of geoeconomics. And on this ground disinformation thrives, undermining the trust of peoples in their institutions and even in the truth of facts."
+   }
+  ],
+  "framing_evidence": {
+   "democracy": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "mt_pdf. Support for implementing the Global Digital Compact and an international normative framework for AI (AI-governance paragraph) is not linked in the text to disinformation or the information space, so it is not recorded (rule 8.2). The call for cooperation on cyberthreats was not recorded (cyber, not information). 'science is being put to the test' (climate paragraph) is too unspecific to code."
+ },
+ {
+  "iso": "NGA",
+  "country": "Nigeria",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence makes a specific point: propaganda shields perpetrators from justice and criminalises truth-telling, betraying the UN's promise.",
+  "summary": "Nigeria warned of a world unable to tell victim from aggressor, saying that when investment in propaganda shields perpetrators from justice and telling the truth becomes a crime, the promise of this institution is betrayed.",
+  "framings": [
+   "conflict_security",
+   "un_multilateralism"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p2",
+    "text": "We should all be afraid of a world in which we can no longer tell the victim from the aggressor. When our investment in propaganda shields perpetrators from justice to the point that telling the truth becomes a crime, the promise of this institution stands betrayed."
+   }
+  ],
+  "framing_evidence": {
+   "conflict_security": [
+    "q1"
+   ],
+   "un_multilateralism": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "'our investment in propaganda' uses a collective 'our'; no actor is named, so attributed_to is empty. The preceding paragraph of the statement concerns Sudan and other wars. p1 'false choice' is a false positive."
+ },
+ {
+  "iso": "ROU",
+  "country": "Romania",
+  "relevance": "central",
+  "relevance_reason": "The statement opens with a dedicated paragraph on manipulation via social media and returns to disinformation twice (Moldova, Europe).",
+  "summary": "Romania opened by calling manipulation via social media, through coordinated fake accounts, a threat to democracy that denies freedom of speech, and described hybrid campaigns including disinformation against Moldova and Europe, linking the latter to the Russian Federation.",
+  "framings": [
+   "democracy",
+   "platforms_governance",
+   "conflict_security"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "let me first draw your attention to a threat to our democracies that I do not believe is receiving the interest it deserves: manipulation via social media."
+   },
+   {
+    "id": "q2",
+    "passage": "p1",
+    "text": "The fundamental principle of democracy is ”one person, one voice, one vote”, but, if thousands of fake accounts speak in a coordinated manner, the individual's voice is no longer heard, and freedom of speech is denied."
+   },
+   {
+    "id": "q3",
+    "passage": "p2",
+    "text": "It is facing the effects of the economic shock caused by Russia's aggression and a sustained hybrid campaign consisting of disinformation, energy pressure and attempts to destabilise its democratic institutions."
+   },
+   {
+    "id": "q4",
+    "passage": "p2",
+    "text": "The threat posed by the Russian Federation is not limited to Ukraine. Europe is the target of hybrid war, encompassing cyberattacks, disinformation campaigns, sabotage and disruption of critical infrastructure, with the intention of undermining citizens' trust in democratic institutions and discouraging support for Ukraine."
+   }
+  ],
+  "framing_evidence": {
+   "democracy": [
+    "q1",
+    "q2",
+    "q4"
+   ],
+   "platforms_governance": [
+    "q1",
+    "q2"
+   ],
+   "conflict_security": [
+    "q3",
+    "q4"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p2",
+    "text": "Romania will continue to support the resilience of our neighbour, the Republic of Moldova, the second most affected country in this war.",
+    "type": "pledge",
+    "theme": "international_cooperation"
+   },
+   {
+    "id": "c2",
+    "passage": "p2",
+    "text": "Romania is a firm supporter of the Republic of Moldova in the face of these challenges.",
+    "type": "action",
+    "theme": "international_cooperation"
+   }
+  ],
+  "attributed_to": [
+   "the Russian Federation"
+  ],
+  "notes": "platforms_governance rests on the social-media/fake-accounts framing; Romania proposes no platform regulation in the passages. 'Europe is the target' was not coded 'targeted' because Romania does not name itself. Attribution: the Moldova campaign follows 'Russia's aggression', and the hybrid war on Europe follows 'The threat posed by the Russian Federation'. c1/c2 concern support to Moldova against several challenges (economic, energy, hybrid incl. disinformation), so they are broader than information integrity."
+ },
+ {
+  "iso": "WSM",
+  "country": "Samoa",
+  "relevance": "none",
+  "relevance_reason": "'lies' is a verb ('The answer lies in'); false positive.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "SGP",
+  "country": "Singapore",
+  "relevance": "none",
+  "relevance_reason": "'polarised' describes inter-state relations and geopolitics; no information dimension.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "SOM",
+  "country": "Somalia",
+  "relevance": "none",
+  "relevance_reason": "Intolerance and political polarisation are named as weakening international cooperation, with no reference to information or speech: a false positive of the recall cue.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "Close to none: polarisation here is political, not informational; kept adjacent because of 'intolerance'."
+ },
+ {
+  "iso": "TUN",
+  "country": "Tunisia",
+  "relevance": "none",
+  "relevance_reason": "'lies' is a verb ('lies in the organisation's ability'); false positive.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "VEN",
+  "country": "Venezuela",
+  "relevance": "passing",
+  "relevance_reason": "One clause says the political class should not be held hostage by media algorithms (the information ecosystem), without development.",
+  "summary": "Venezuela said it must aspire to a political class committed to national interests above all and not held hostage by media algorithms.",
+  "framings": [
+   "ai_tech",
+   "democracy"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "We must aspire to a Venezuela whose political class is intimately committed to the national interests above anything else, and is not held hostage by media algorithms."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q1"
+   ],
+   "democracy": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "mt_pdf. Close call between passing and adjacent: 'media algorithms' is the only reference and its meaning is not developed. 'more polarized' refers to the world, not information. The 'We must aspire' sentence is an aspiration, not recorded as a call."
+ },
+ {
+  "iso": "ZWE",
+  "country": "Zimbabwe",
+  "relevance": "none",
+  "relevance_reason": "'manipulative' describes unilateral coercive measures (sanctions) as a foreign policy tool, not information.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ }
+]

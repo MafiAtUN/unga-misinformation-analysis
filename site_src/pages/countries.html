@@ -1,0 +1,25 @@
+<!--{"title":"Countries","nav":"countries","desc":"Country by country: every UN General Debate statement on misinformation, disinformation, hate speech and information integrity from 1946 to 2026.","script":"countries.js"}-->
+<div id="view-index">
+<section class="hero" style="padding-bottom:28px">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Countries</p>
+      <h1 style="font-size:clamp(38px,5.4vw,80px)">Two hundred records, <em>one table</em></h1>
+      <p class="lede">Every delegation that has addressed the General Debate since 1946, with how often it has used the modern vocabulary and what it said at the 81st session. Sort any column; open a country for its full record.</p>
+    </div>
+    <aside class="hero-aside"><label class="ctl" style="display:grid;gap:8px"><span>Find a country</span><input type="search" id="find" placeholder="Type a name or ISO code" style="width:100%;font-size:16px;min-height:42px" list="country-list" autocomplete="off"></label><datalist id="country-list"></datalist></aside>
+  </div>
+</section>
+<section style="padding-bottom:72px">
+  <div class="wrap">
+    <div class="controls" role="toolbar" aria-label="Table filters">
+      <label class="ctl"><span>Region</span><select id="t-cont"><option value="">All</option></select></label>
+      <label class="ctl"><span>Group</span><select id="t-group"><option value="">All</option></select></label>
+      <label class="ctl"><span>2026</span><select id="t-rel"><option value="">Any</option><option value="addr">Addressed it</option><option value="central">Central</option><option value="substantive">Substantive</option><option value="passing">In passing</option></select></label>
+      <span class="ctl" style="margin-left:auto"><b id="t-count" class="num">—</b>&nbsp;delegations</span>
+    </div>
+    <div class="table-wrap"><table class="data" id="tbl"><thead></thead><tbody></tbody></table></div>
+  </div>
+</section>
+</div>
+<div id="view-dossier" hidden></div>

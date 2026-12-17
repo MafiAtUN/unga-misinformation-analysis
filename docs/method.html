@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method & verification · The Integrity Record</title>
+<meta name="description" content="How the Integrity Record was built: the vocabulary, the matching rules, the AI-assisted close reading of the 81st session, and every check the data passed.">
+<meta property="og:title" content="Method & verification · The Integrity Record">
+<meta property="og:description" content="How the Integrity Record was built: the vocabulary, the matching rules, the AI-assisted close reading of the 81st session, and every check the data passed.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16130F">
+<meta name="data-version" content="2a0bc35f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' fill='%23F4F1EA'/%3E%3Crect x='1.5' y='1.5' width='27' height='27' fill='none' stroke='%2316130F' stroke-width='3'/%3E%3Crect x='6' y='7.5' width='18' height='3' fill='%2316130F'/%3E%3Crect x='5' y='13' width='20' height='4.5' fill='%23D23A1F'/%3E%3Crect x='6' y='20' width='11' height='3' fill='%2316130F'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=e3fb12de">
+</head>
+<body data-page="method">
+<a class="skip" href="#main">Skip to content</a>
+<div class="topline" role="note">
+  <div class="wrap">
+    <span class="live">UN General Debate · 1946–2026</span>
+    <span class="right"><span>11,335 statements</span><span>34 terms</span><a href="method.html#verification">Every figure re-counted · 2026-12-17</a></span>
+  </div>
+</div>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="The Integrity Record — home">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><rect x="1.5" y="1.5" width="27" height="27" fill="none" stroke="#16130F" stroke-width="3"/><rect x="6" y="7.5" width="18" height="3" fill="#16130F"/><rect x="5" y="13" width="20" height="4.5" fill="#D23A1F"/><rect x="6" y="20" width="11" height="3" fill="#16130F"/></svg>
+      <span class="brand-name">The <b>Integrity</b> Record</span>
+    </a>
+    <nav aria-label="Sections"><ul class="nav"><li><a href="index.html"><span>01</span>Overview</a></li><li><a href="atlas.html"><span>02</span>Atlas</a></li><li><a href="timeline.html"><span>03</span>Eighty years</a></li><li><a href="session81.html"><span>04</span>81st session</a></li><li><a href="commitments.html"><span>05</span>Commitments</a></li><li><a href="countries.html"><span>06</span>Countries</a></li><li><a href="explorer.html"><span>07</span>Search</a></li><li><a href="method.html" aria-current="page"><span>08</span>Method</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Method &amp; verification</p>
+      <h1 style="font-size:clamp(38px,5.4vw,80px)">How every number <em>was made, and checked</em></h1>
+      <p class="lede">The eighty-year series is counted by machine over every statement. The 81st session was also read, by AI coders working to a published codebook and re-read by independent AI reviewers. Every quotation is checked character for character against the statement, and every figure by tests that are published with the data.</p>
+    </div>
+    <aside class="hero-aside"><dl>
+      <div><dt>Automated checks</dt><dd><span data-stat="tests">—</span><small>passed, of <span data-stat="tests_total">—</span></small></dd></div>
+      <div><dt>Quotations verified</dt><dd><span data-stat="quotes">—</span><small>found verbatim in the statements</small></dd></div>
+    </dl></aside>
+  </div>
+</section>
+
+<section class="section first" style="padding-top:12px">
+  <div class="wrap grid cols-2" style="gap:56px;align-items:start">
+    <div class="prose">
+      <p class="kicker">01 · The corpus</p>
+      <h2 style="margin-bottom:18px">What was read</h2>
+      <p>Every General Debate statement from the first session (1946) to the eighty-first (2026): <b data-stat="speeches">—</b> statements by <b data-stat="countries">—</b> delegations, <b data-stat="words">—</b> words.</p>
+      <p>Sessions 1–80 come from the <a href="https://doi.org/10.7910/DVN/0TJX8Y">UN General Debate Corpus</a> (Baturo, Dasandi and Mikhaylov), the English texts of the official records. Session 81 was captured from <a href="https://gadebate.un.org/en/81">gadebate.un.org</a> as the debate happened, and the English text of each statement comes from one of three sources, recorded for every statement:</p>
+      <div id="sources" class="stack" style="margin:18px 0 22px"></div>
+      <p>The corpus folds the USSR into the Russian Federation and keeps Yugoslavia, Czechoslovakia, East Germany and South Yemen as separate, historical delegations. The European Union, the Holy See and the State of Palestine speak as observers and are included.</p>
+    </div>
+    <div class="prose">
+      <p class="kicker">02 · Matching</p>
+      <h2 style="margin-bottom:18px">How a word is counted</h2>
+      <p>Every term is a regular expression, applied without regard to case and with word boundaries, so “propaganda” never matches “propagandist”. Multi-word terms allow any whitespace between words: PDF texts break lines inside phrases, and a literal space missed “hate⏎speech”. At the 81st session that alone was the difference between 2 statements and 5.</p>
+      <p>A statement “uses” a vocabulary if any of its terms matches at least once. Shares are always of that year’s statements, because the number speaking grew from <b data-stat="y_first">—</b> in 1946 to <b data-stat="y_last">—</b> in 2026.</p>
+      <p><b>Two words on the commissioned list had to be narrowed.</b> Bare <i>false</i> appears in <span data-stat="false_raw">—</span> statements and is overwhelmingly rhetorical: “a false choice”, “a false pretext”, “a false dilemma”. It is counted only when it qualifies an information noun (false information, news, narratives, propaganda, rumours, stories, reports, content, messages, facts). <i>Falsified</i> also means election fraud in this corpus, so it is counted only within four words of history, facts, truth, information, news, quotes or reality.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">03 · The vocabulary</p><h2><span data-stat="n_terms">—</span> terms, measured one by one</h2></div>
+      <p class="lede">The twelve commissioned terms, and the related terms added after measuring which phrases cluster around them. The pattern under each term is exactly what the pipeline runs.</p>
+    </div>
+    <div class="table-wrap"><table class="data" id="terms"><thead><tr><th>Term</th><th>Vocabulary</th><th class="n">Statements</th><th class="n">Mentions</th><th class="n">First</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="grid cols-2" style="margin-top:56px;gap:56px;align-items:start">
+      <div>
+        <h3 style="margin-bottom:10px">How the related terms were found</h3>
+        <p class="small" style="font-size:15px;color:var(--ink-2);margin:0 0 16px">In the <b data-stat="disc_n">—</b> statements since <span data-stat="disc_from">—</span>, the <span data-stat="disc_win">—</span> characters either side of every commissioned term were compared with the same statements as a whole. Phrases are ranked by how many times more often they occur near the terms than elsewhere, and must appear near them in at least <span data-stat="disc_min">—</span> different statements. Every phrase at least four times more common near the terms:</p>
+        <div class="table-wrap" style="max-height:560px;overflow:auto"><table class="data" id="disc"><thead><tr><th>Phrase</th><th class="n">Statements</th><th class="n">× more often</th><th>Outcome</th></tr></thead><tbody></tbody></table></div>
+        <p class="small" style="margin-top:12px">“Only near” means the phrase never occurs elsewhere in those statements. Phrases made of nothing but the commissioned terms top the list by construction and are left out: <span id="disc-seeds"></span>. Established synonyms too rare for this method to surface (deepfakes, infodemic, post-truth, information manipulation) were measured separately and read in context before being kept.</p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:10px">What was left out, and why</h3>
+        <p class="small" style="font-size:15px;color:var(--ink-2);margin:0 0 16px">Three candidates were measured across the whole corpus and read in a fixed random sample. Open a sample to read what the decision was based on.</p>
+        <div id="cands" class="stack" style="gap:22px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="coding">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">04 · The 81st session</p><h2>Reading <span data-stat="s81_n">—</span> statements</h2></div>
+      <p class="lede">Keywords find the vocabulary. They cannot tell a pledge from a call, or see “information that appears real but is, in fact, fake”. So the 81st session was also read.</p>
+    </div>
+    <ol class="grid cols-4" style="list-style:none;padding:0;margin:0" id="steps"></ol>
+    <div class="callout" style="margin-top:36px;max-width:84ch"><span class="ic">i</span><p><b>Who did the reading.</b> The coders and reviewers were instances of an AI model (Claude, by Anthropic). Each worked alone on its share of statements, with the codebook as its only instruction. Their output was checked by script, not taken on trust: any quotation that is not a verbatim span of the statement is rejected. The judgements, such as how central a passage is or whether a sentence is a pledge, are the model’s. Before using a country’s record in a funding decision, read its quotations and the statement itself. Every card links to it.</p></div>
+    <div class="grid cols-2" style="margin-top:48px;gap:48px;align-items:start">
+      <div><h3 style="margin-bottom:12px">Keywords and reading, side by side</h3>
+        <p class="small" style="margin:0 0 16px">Every statement where the keyword count and the reading disagree, with the reason. Most are delegations that raised the subject in words no list contains. A few used a term without addressing information integrity.</p>
+        <div class="table-wrap" style="max-height:520px;overflow:auto"><table class="data" id="recon"><thead><tr><th>Delegation</th><th>Keywords</th><th>Reading</th><th>Why</th></tr></thead><tbody></tbody></table></div></div>
+      <div><h3 style="margin-bottom:12px">Does the way a 2026 text was obtained change the result?</h3>
+        <p class="small" style="margin:0 0 16px">Machine translations and automatic transcripts can lose a word. One UN transcript reads “this information warfare”, almost certainly “disinformation warfare”. The table shows keyword use for the same delegations in 2025 and 2026, grouped by how their 2026 text was obtained, beside the reading:</p>
+        <div class="table-wrap"><table class="data" id="bysource"><thead><tr><th>2026 text</th><th class="n">Statements</th><th class="n">Keywords, 2025</th><th class="n">Keywords, 2026</th><th class="n">Addressed (reading)</th></tr></thead><tbody></tbody></table></div>
+        <p class="small" style="margin-top:12px" id="bysource-note"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="verification">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">05 · Verification</p><h2>Every check, and whether it passed</h2></div>
+      <p class="lede">Run <span data-stat="verified_at">—</span>. The tests were also run against four deliberately altered data files, to confirm that they fail when the data is wrong.</p>
+    </div>
+    <div class="table-wrap"><table class="data" id="checks"><thead><tr><th>Check</th><th>What it shows</th><th class="n">Result</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid cols-2" style="gap:56px;align-items:start">
+    <div class="prose">
+      <p class="kicker">06 · Limits</p>
+      <h2 style="margin-bottom:18px">What this cannot tell you</h2>
+      <p><b>It measures speech, not policy.</b> A General Debate statement is one speech, and the head of delegation chooses what goes in it. Silence is not indifference, and a pledge at the rostrum is not a programme on the ground.</p>
+      <p><b>Salience is not need.</b> A country that speaks often about disinformation may be well resourced to counter it. One that never mentions it may be the most exposed. Use this as one signal of where a proposal will find a willing partner, not as a measure of where support is needed most.</p>
+      <p><b>It reads English.</b> Most statements were delivered in other languages, and the corpus holds their English renderings. A term can appear or vanish in translation.</p>
+      <p><b>Keywords miss paraphrase.</b> The eighty-year series counts vocabulary, so it will undercount a delegation that describes the problem without naming it. That is why the 81st session was read, and why the reading finds more delegations than the keyword count.</p>
+      <p><b>Coding is judgement.</b> It follows a published codebook, was checked mechanically, and was re-read by an independent reviewer with the full statement in hand. Close calls are recorded in each country’s review note. Reasonable readers could place a handful of statements one level higher or lower.</p>
+    </div>
+    <div class="prose">
+      <p class="kicker">07 · Reuse</p>
+      <h2 style="margin-bottom:18px">Data and citation</h2>
+      <p>Everything on this site can be downloaded: <a href="data/downloads/session81_coding.csv">the 81st-session coding</a>, <a href="data/downloads/session81_commitments.csv">every commitment</a>, <a href="data/downloads/country_year.csv">counts by country and year</a> and <a href="data/downloads/mentions.csv">every mention in context</a>. The pipeline, codebook, raw coding, reviewer logs and tests are in the <a href="https://github.com/MafiAtUN/unga-misinformation-analysis">source repository</a>.</p>
+      <p>Statement texts: United Nations. Sessions 1–80 via the UN General Debate Corpus, Harvard Dataverse, <a href="https://doi.org/10.7910/DVN/0TJX8Y">doi:10.7910/DVN/0TJX8Y</a>. Session 81 via gadebate.un.org. Map: Natural Earth via world-atlas. Typefaces: Newsreader, Schibsted Grotesk and JetBrains Mono (SIL Open Font Licence).</p>
+      <p class="small">This is an independent analysis of public statements and not an official United Nations publication.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="brand-name">The <b>Integrity</b> Record</span>
+        <p style="max-width:44ch;margin-top:14px">How the member states of the United Nations have spoken about misinformation, disinformation, hate speech and the integrity of information at the General Debate, from the first session in 1946 to the eighty-first in 2026.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Overview</a></li><li><a href="atlas.html">Atlas</a></li><li><a href="timeline.html">Eighty years</a></li><li><a href="session81.html">81st session</a></li><li><a href="commitments.html">Commitments</a></li><li><a href="countries.html">Countries</a></li><li><a href="explorer.html">Search</a></li><li><a href="method.html">Method</a></li></ul></div>
+      <div><h4>Data</h4><ul>
+        <li><a href="data/downloads/session81_coding.csv">81st session coding (CSV)</a></li>
+        <li><a href="data/downloads/session81_commitments.csv">Commitments (CSV)</a></li>
+        <li><a href="data/downloads/country_year.csv">Country × year counts (CSV)</a></li>
+        <li><a href="data/downloads/mentions.csv">Every mention (CSV)</a></li>
+      </ul></div>
+      <div><h4>Sources</h4><ul>
+        <li><a href="https://doi.org/10.7910/DVN/0TJX8Y">UN General Debate Corpus</a> (1946–2025)</li>
+        <li><a href="https://gadebate.un.org/en/81">gadebate.un.org</a> (2026)</li>
+        <li><a href="method.html">Method &amp; verification</a></li>
+        <li><a href="https://github.com/MafiAtUN/unga-misinformation-analysis">Source code &amp; pipeline</a></li>
+      </ul></div>
+    </div>
+    <div class="disclaimer">
+      <span>An independent analysis of public statements. Not an official United Nations publication. Quotations are verbatim from the statement texts; 2026 texts include machine translations and UN automatic transcripts, marked where used.</span>
+      <span class="mono">Data built 2026-12-17</span>
+    </div>
+  </div>
+</footer>
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="assets/vendor/d3.min.js"></script>
+
+<script type="importmap">{"imports":{"./assets/js/core.js":"./assets/js/core.js?v=e3fb12de","./assets/js/charts.js":"./assets/js/charts.js?v=e3fb12de"}}</script>
+<script type="module" src="assets/js/method.js?v=e3fb12de"></script>
+</body>
+</html>

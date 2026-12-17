@@ -1,0 +1,55 @@
+<!--{"title":"Commitments","nav":"commitments","desc":"Every pledge, action and endorsement on information integrity made at the 81st UN General Debate (2026), quoted verbatim, with partner signals for tailoring support.","script":"commitments.js"}-->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker teal">Commitments · 81st session</p>
+      <h1 style="font-size:clamp(38px,5.4vw,80px)">What they said they would do, <em>verbatim</em></h1>
+      <p class="lede">A commitment here is something a delegation says <i>it</i> has done, will do, or formally supports. Calls on everyone else are kept apart, because “the international community must act” commits no one.</p>
+    </div>
+    <aside class="hero-aside"><dl>
+      <div><dt>Delegations with a commitment</dt><dd><span data-stat="withc">—</span><small>of <span data-stat="addr">—</span> that addressed information integrity</small></dd></div>
+      <div><dt>Commitments</dt><dd><span data-stat="ncommit">—</span><small><span data-stat="ncall">—</span> further calls on others</small></dd></div>
+    </dl></aside>
+  </div>
+</section>
+
+<section class="section first" style="padding-top:8px">
+  <div class="wrap">
+    <div class="grid cols-4" id="type-tiles" style="gap:0;border-top:1px solid var(--ink)"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker teal">The ledger</p><h2>Every commitment and call</h2></div>
+      <p class="lede">Grouped by kind, then by theme. Each line is the delegation’s own sentence, checked character for character against its statement.</p>
+    </div>
+    <div class="controls" role="toolbar" aria-label="Ledger filters">
+      <span class="ctl"><span>Kind</span><span id="l-type"></span></span>
+      <label class="ctl"><span>Theme</span><select id="l-theme"><option value="">All themes</option></select></label>
+      <button class="btn ghost" id="l-csv" type="button" style="margin-left:auto">Download CSV</button>
+    </div>
+    <div id="ledger"></div>
+  </div>
+</section>
+
+<section class="section" id="partners">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker teal">Partner signals</p><h2>Where a proposal will meet a stated priority</h2></div>
+      <p class="lede">Each delegation placed by how persistently it has raised information disorder (sessions out of the last ten, 2016–2025) against how deeply it engaged in 2026. A teal ring marks a commitment.</p>
+    </div>
+    <div class="callout" style="margin-bottom:26px"><span class="ic">i</span><p><b>Read this as a conversation starter, not a needs assessment.</b> What a delegation says at the General Debate measures salience in its foreign policy, not the state of its information ecosystem, its capacity or its demand for support. A country silent here may need support most. Pair these signals with country-level evidence before shaping a proposal.</p></div>
+    <div class="controls" role="toolbar" aria-label="Partner filters">
+      <label class="ctl"><span>Group</span><select id="p-group"><option value="">All delegations</option></select></label>
+      <label class="ctl"><span>Region</span><select id="p-cont"><option value="">All regions</option></select></label>
+      <button class="btn ghost" id="p-csv" type="button" style="margin-left:auto">Download CSV</button>
+    </div>
+    <figure class="fig">
+      <div class="chart" id="grid"></div>
+      <div class="fig-foot"><span><b>Read:</b> right means persistent, up means deeper engagement in 2026. Hover a name for its record; click to open the country.</span><span>Persistence counts sessions using the modern vocabulary (keyword); 2026 depth is the close reading.</span></div>
+    </figure>
+    <div class="grid cols-4" id="segments" style="margin-top:40px"></div>
+  </div>
+</section>

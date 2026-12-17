@@ -1,0 +1,162 @@
+[
+  {
+    "iso": "ALB",
+    "verdict": "revised",
+    "changes": [
+      "Added q6 (p9, smaller nations/languages; digital sovereignty not a privilege of the richest states) and framing development_divide: the text shows it and the coder left it out only for a four-quote limit, but central allows six.",
+      "Sovereignty evidence moved from q4 to new q5 ('Sovereignty no longer erodes only at the border. It erodes in the feed.', full statement) and q6: q4 shows foreign states manipulating reach, not the sovereignty framing required by rule 8.1/8.4.",
+      "Added commitment c6 (call, capacity_financing): 'And smaller nations and smaller languages must not be abandoned outside this protective architecture.' is a further element of the compact Albania calls for (rule 8.2: tied by 'this protective architecture').",
+      "Removed 'a human actor' from attributed_to: the statement deliberately names nobody as the author of the fabrication, and the codebook asks for an empty entry when nobody is named.",
+      "Notes rewritten to match."
+    ]
+  },
+  {
+    "iso": "DZA",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "AND",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "ARM",
+    "verdict": "revised",
+    "changes": [
+      "Removed framing sovereignty: rule 8.1 — external manipulation of an election is democracy (+ conflict_security, kept), and q1 does not frame it as a non-interference/information-security claim."
+    ]
+  },
+  {
+    "iso": "BEN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "BOL",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "BRA",
+    "verdict": "revised",
+    "changes": [
+      "Removed commitment c1 (pledge): rule 8.2 — the sentence does not name misinformation or the information space and is not tied to the misinformation sentence by any explicit link; the coder had flagged it as a close call.",
+      "Added framing targeted (evidence q3): rule 8.5 — the statement says misinformation networks aim to distort Brazil's own public debate during its election campaign.",
+      "Extended q4 by two sentences ('Brazilian democracy belongs to Brazilians. Brazil continues to be a sovereign country.') so that the sovereignty framing is shown by quoted text (rule 8.4); sovereignty evidence is now q3 and q4.",
+      "Summary rewritten: it described c1 as a pledge, which is no longer recorded."
+    ]
+  },
+  {
+    "iso": "CAF",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "CIV",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "COD",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "DNK",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "DOM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "FIN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "FRA",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "KGZ",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "LTU",
+    "verdict": "revised",
+    "changes": [
+      "Removed framing sovereignty: rule 8.1 — 'foreign information manipulation and interference' is democracy and conflict_security (both already coded), and nothing in the text frames it as a non-interference/information-security claim."
+    ]
+  },
+  {
+    "iso": "LUX",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "FSM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "MNE",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "NAM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "MKD",
+    "verdict": "revised",
+    "changes": [
+      "Added q4 (full statement: 'It is not enough to tell them what is true. We must build institutions they can trust when the truth is uncomfortable for everyone.') as democracy evidence: it is the statement's answer to the disinformation it describes, and the coder could not quote it because it fell outside the passage.",
+      "Summary extended to the response q4 shows."
+    ]
+  },
+  {
+    "iso": "SMR",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "SRB",
+    "verdict": "revised",
+    "changes": [
+      "Removed framing sovereignty: rule 8.1/8.4 — q1 lists disinformation and influence attempts as methods of great-power confrontation (conflict_security, kept) but does not show the non-interference/information-security objection.",
+      "Added q3 (full statement) and framing hate_cohesion: the statement accuses Croatia of being proud of its Nazi past and of 'the use of Nazi slogans and symbols today' — hateful expression, outside the coder's passages.",
+      "attributed_to set to ['the Republic of Croatia'] for q3 (the statement's own words); relevance_reason, summary and notes updated. Relevance stays passing."
+    ]
+  },
+  {
+    "iso": "SDN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "SUR",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "TON",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "USA",
+    "verdict": "revised",
+    "changes": [
+      "Relevance none → adjacent: the full statement (outside the coder's passage) calls a group's claims the 'Russia, Russia, Russia hoax' and the 'Ukraine, Ukraine, Ukraine hoax' — not a false positive, but a dismissal of claims as false with no target named (rule 8.5) and no framing shown (rule 8.4), so adjacent rather than passing.",
+      "Added the one adjacent quote (full statement), a summary, and a new relevance_reason and notes."
+    ]
+  }
+]

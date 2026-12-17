@@ -1,0 +1,43 @@
+[
+  {
+    "iso": "NOR",
+    "why": "Cross-batch consistency. Generic polarisation with no reference to information, media, speech or rhetoric is a recall-cue false positive, which the codebook's `none` covers; Denmark's identical case was coded `none` in another batch.",
+    "set": {
+      "relevance": "none",
+      "relevance_reason": "Polarisation is named as a democratic trend with no reference to information, media, speech or disinformation: a false positive of the recall cue.",
+      "summary": "",
+      "framings": [],
+      "quotes": [],
+      "framing_evidence": {},
+      "commitments": [],
+      "attributed_to": []
+    }
+  },
+  {
+    "iso": "SOM",
+    "why": "Cross-batch consistency, as for Norway and Denmark: generic polarisation with no information element is `none`.",
+    "set": {
+      "relevance": "none",
+      "relevance_reason": "Intolerance and political polarisation are named as weakening international cooperation, with no reference to information or speech: a false positive of the recall cue.",
+      "summary": "",
+      "framings": [],
+      "quotes": [],
+      "framing_evidence": {},
+      "commitments": [],
+      "attributed_to": []
+    }
+  },
+  {
+    "iso": "LTU",
+    "why": "Cross-batch consistency. Iceland's 'must cooperate internationally… while confronting its risks' was recorded as a call; Lithuania's sentence names manipulation explicitly and follows its passage on attacks on information integrity, so rule 8.2 is met and it is recorded the same way.",
+    "add_commitments": [
+      {
+        "id": "c1",
+        "passage": "p2",
+        "text": "Together, we must ensure that AI serves human dignity, sustainable development, and international security, rather than becoming a new instrument of inequality, manipulation, or conflict.",
+        "type": "call",
+        "theme": "ai_governance"
+      }
+    ]
+  }
+]

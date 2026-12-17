@@ -1,0 +1,727 @@
+[
+  {
+    "iso": "ALB",
+    "country": "Albania",
+    "relevance": "central",
+    "relevance_reason": "The whole statement, titled 'Artificial Intelligence, Automation, Manipulation and the Sovereign Imperative', is devoted to AI-enabled manipulation: a national case, an analysis of 'reach', a national tool and an international proposal.",
+    "summary": "Albania's statement centres on AI-enabled manipulation: a fabricated narrative of an Israeli invasion of its coast, election interference targeting single voters, and reach that platforms and foreign states can manipulate. It reports building an AI 'digital Mirror' and calls for an international compact.",
+    "framings": [
+      "targeted",
+      "ai_tech",
+      "hate_cohesion",
+      "democracy",
+      "platforms_governance",
+      "sovereignty"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p4",
+        "text": "A fabricated narrative of an Israeli invasion of the Albanian coast, an invasion that had never occurred, was manufactured, personalised and delivered through voices, pages and channels citizens already trusted."
+      },
+      {
+        "id": "q2",
+        "passage": "p4",
+        "text": "The algorithm did not develop hatred. It discovered how to activate ours."
+      },
+      {
+        "id": "q3",
+        "passage": "p4",
+        "text": "Election interference no longer requires one television station or one piece of propaganda repeated to an entire population. It can now operate at the resolution of one voter."
+      },
+      {
+        "id": "q4",
+        "passage": "p5",
+        "text": "Reach can be purchased, automated, manipulated and secretly assigned by platforms, corporations, criminal networks and foreign states."
+      }
+    ],
+    "framing_evidence": {
+      "targeted": [
+        "q1"
+      ],
+      "ai_tech": [
+        "q2"
+      ],
+      "hate_cohesion": [
+        "q2"
+      ],
+      "democracy": [
+        "q3"
+      ],
+      "platforms_governance": [
+        "q4"
+      ],
+      "sovereignty": [
+        "q4"
+      ]
+    },
+    "commitments": [
+      {
+        "id": "c1",
+        "passage": "p8",
+        "text": "This is why Albania is building an artificial intelligence based digital Mirror.",
+        "type": "action",
+        "theme": "institutions_programmes"
+      },
+      {
+        "id": "c2",
+        "passage": "p9",
+        "text": "Albania therefore calls for an international compact for sovereign and democratic artificial intelligence.",
+        "type": "call",
+        "theme": "ai_governance"
+      },
+      {
+        "id": "c3",
+        "passage": "p9",
+        "text": "First, citizens must know when politically consequential content has been artificially generated or materially manipulated.",
+        "type": "call",
+        "theme": "ai_governance"
+      },
+      {
+        "id": "c4",
+        "passage": "p9",
+        "text": "Second, the architecture of reach must become transparent. Citizens and states must be able to know who created, financed, targeted and artificially amplified consequential political content.",
+        "type": "call",
+        "theme": "platform_accountability"
+      },
+      {
+        "id": "c5",
+        "passage": "p9",
+        "text": "Fourth, democracies must create a shared early warning system so that evidence of artificial intelligence driven 26 manipulation can travel between allies as quickly as the manipulation itself.",
+        "type": "call",
+        "theme": "international_cooperation"
+      }
+    ],
+    "attributed_to": [
+      "a human actor",
+      "platforms, corporations, criminal networks and foreign states"
+    ],
+    "notes": "The author of the fabricated Israeli-invasion narrative is not named ('A human actor did', p4). The first 'attributed_to' entry is that unnamed actor; the second lists who the statement says can manipulate reach (p5). A development-divide strand ('Digital sovereignty cannot become a privilege reserved for the richest states', p9) and the direct line 'Artificial intelligence outside accountability can eliminate the distance between a lie and the human mind' (p4) are not cited because of the four-quote limit, so development_divide is not coded. The Mirror's functions are set out in the sentence after c1 (p8); not recorded separately to avoid double-counting. The compact's third element (accountability for public-sector AI use) is AI governance generally and not recorded."
+  },
+  {
+    "iso": "DZA",
+    "country": "Algeria",
+    "relevance": "none",
+    "relevance_reason": "Only hit is 'polarization' in a list of global trends among States; the passage says nothing about information, speech or media.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "AND",
+    "country": "Andorra",
+    "relevance": "none",
+    "relevance_reason": "False positives: attacks on humanitarian personnel and UN staff (physical), AI that should 'strengthen our democracies' with no information element, and language as a human capacity.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "ARM",
+    "country": "Armenia",
+    "relevance": "substantive",
+    "relevance_reason": "A full sentence makes a specific claim: the June parliamentary elections took place amid external information manipulation and mass disinformation used in a plan to seize the state.",
+    "summary": "Armenia says its June parliamentary elections took place amid external information manipulation, with external and internal forces using mass disinformation and hybrid tools in a plan to seize the state, and credits its institutions' resilience with preventing state capture.",
+    "framings": [
+      "democracy",
+      "targeted",
+      "sovereignty",
+      "conflict_security",
+      "literacy_resilience"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "The elections took place under special circumstances of external information manipulation, and a number of external and internal forces were developing and implementing a plan to seize the state, using mass disinformation, hybrid and other tools, as well as the distribution of mass voter bribes."
+      },
+      {
+        "id": "q2",
+        "passage": "p1",
+        "text": "But the democratic and institutional reforms we have implemented in recent years proved their strength, and Armenia's state institutions demonstrated high resilience, preventing state capture and giving the people of Armenia the opportunity to have their say."
+      }
+    ],
+    "framing_evidence": {
+      "democracy": [
+        "q1",
+        "q2"
+      ],
+      "targeted": [
+        "q1"
+      ],
+      "sovereignty": [
+        "q1"
+      ],
+      "conflict_security": [
+        "q1"
+      ],
+      "literacy_resilience": [
+        "q2"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [
+      "a number of external and internal forces"
+    ],
+    "notes": "conflict_security rests on 'hybrid and other tools' and 'a plan to seize the state'. literacy_resilience is a close call: the resilience credited is institutional ('state institutions demonstrated high resilience'), not societal or educational. The 'democratic and institutional reforms we have implemented' are general reforms, not an information-integrity action, so no commitment is recorded."
+  },
+  {
+    "iso": "BEN",
+    "country": "Benin",
+    "relevance": "none",
+    "relevance_reason": "Only false positive: 'a dimension that lies at the heart of Benin's identity' (the verb 'lies'); the passage is about the history of people 'torn from their lands'.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "BOL",
+    "country": "Bolivia",
+    "relevance": "adjacent",
+    "relevance_reason": "Social networks are mentioned only as the medium of the president's own campaign; nothing on false, manipulated or hateful information.",
+    "summary": "Bolivia's president says he is 'the product of digitalization' and ran his campaign on social networks alone; social media is mentioned for that purpose, not in relation to false, manipulated or hateful information.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "I am the product of digitalization. I conducted my campaign on social networks alone."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN automatic transcript; no garble affects the reading."
+  },
+  {
+    "iso": "BRA",
+    "country": "Brazil",
+    "relevance": "substantive",
+    "relevance_reason": "Full sentences make specific points in two places: misinformation and anti-vaccine campaigns against science, and misinformation networks aiming to distort public debate in the election campaign.",
+    "summary": "Brazil ties misinformation to resistance to scientific evidence and anti-vaccine campaigns, and warns of misinformation networks aiming to distort public debate in its election campaign, pledging under a free press not to let domestic or foreign enemies of democracy undermine popular will.",
+    "framings": [
+      "health_climate_science",
+      "democracy",
+      "sovereignty",
+      "media_freedom"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "In the age of misinformation, obscurantists resist the evidence of science."
+      },
+      {
+        "id": "q2",
+        "passage": "p1",
+        "text": "Anti-vaccine campaigns are bringing back diseases we thought were eradicated."
+      },
+      {
+        "id": "q3",
+        "passage": "p3",
+        "text": "We know that some abuse this freedom, to associated themselves with foreign interests against the country. We do not underestimate the challenge of misinformation networks that aim to distort public debate during the campaign."
+      },
+      {
+        "id": "q4",
+        "passage": "p3",
+        "text": "Under the watchful eye of a pluralistic citizenry and a free press, we will not allow the enemies of democracy, whether domestic or foreign, to undermine popular will."
+      }
+    ],
+    "framing_evidence": {
+      "health_climate_science": [
+        "q1",
+        "q2"
+      ],
+      "democracy": [
+        "q3",
+        "q4"
+      ],
+      "sovereignty": [
+        "q3"
+      ],
+      "media_freedom": [
+        "q4"
+      ]
+    },
+    "commitments": [
+      {
+        "id": "c1",
+        "passage": "p3",
+        "text": "Under the watchful eye of a pluralistic citizenry and a free press, we will not allow the enemies of democracy, whether domestic or foreign, to undermine popular will.",
+        "type": "pledge",
+        "theme": "institutions_programmes"
+      }
+    ],
+    "attributed_to": [
+      "Anti-vaccine campaigns",
+      "misinformation networks"
+    ],
+    "notes": "c1 is a general resolve to protect the election; it is recorded as a pledge because it directly answers the preceding sentence on misinformation networks — close call, and the theme is a best fit (the text cites 'a modern and robust election system', a 'pluralistic citizenry and a free press'). 'to associated themselves' is the source's own typo. p2 (companies 'transferring the impossible task of confronting algorithms to families') concerns technology harms to families, not information integrity, and is not coded."
+  },
+  {
+    "iso": "CAF",
+    "country": "Central African Republic",
+    "relevance": "none",
+    "relevance_reason": "The digital passage covers connectivity, skills transfer, data protection and AI governance under the Global Digital Compact with no reference to false, manipulated or hateful information; the other passage is about youth and armed-group recruitment.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN automatic transcript. The Global Digital Compact is named, but not in connection with information integrity."
+  },
+  {
+    "iso": "CIV",
+    "country": "Côte d'Ivoire",
+    "relevance": "none",
+    "relevance_reason": "Only false positive: 'the challenge now lies in' (the verb 'lies'); the passage is about development financing.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "COD",
+    "country": "Democratic Republic of the Congo",
+    "relevance": "none",
+    "relevance_reason": "False positives: 'lies at the heart' and 'transfer pricing manipulation' (a tax-evasion term); nothing about information.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "DNK",
+    "country": "Denmark",
+    "relevance": "none",
+    "relevance_reason": "'Mistrust, polarisation and divisions are growing' is a generic observation with no information element; the other hit is 'lies in the hands of the warring parties'.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "DOM",
+    "country": "Dominican Republic",
+    "relevance": "none",
+    "relevance_reason": "Only false positive: 'The solution for Haiti lies in Haiti'.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "FIN",
+    "country": "Finland",
+    "relevance": "adjacent",
+    "relevance_reason": "Discusses language between states breaking trust and urges avoiding polarization, framed as 'dignified foreign policy'; it does not name disinformation, hate speech or the information ecosystem.",
+    "summary": "Finland says language can foster co-operation but can also break trust and turn competition into conflict; the point concerns how states speak to and about each other, not false information or hate speech.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Language can foster co-operation, but it can also break trust and turn competition into conflict."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Close call with passing/hate_cohesion. The paragraph just before the passage (outside it, so not quotable) says some 'use dismissive language to describe others and entire groups of people', that 'those with the most provocative rhetoric receive the greatest visibility' and 'Provocation is rewarded with attention'. Coded adjacent because the remedy offered is 'dignified foreign policy', not a response to information disorder."
+  },
+  {
+    "iso": "FRA",
+    "country": "France",
+    "relevance": "adjacent",
+    "relevance_reason": "Social networks are discussed as a harm to children's learning and health, not as a vector of false or manipulated information.",
+    "summary": "France reports that it and others launched an initiative to protect children and adolescents from access to social networks before age 15 or 16; the concern is child protection, not false or manipulated information.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "That is why several of us launched a major initiative to protect our children and adolescents from access to social networks before the age of 15 or 16, depending on the country."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine-translated PDF. The harms cited are a decline in the capacity to learn, obesity and mental health disorders; the initiative is therefore not recorded as an information-integrity commitment."
+  },
+  {
+    "iso": "KGZ",
+    "country": "Kyrgyzstan",
+    "relevance": "none",
+    "relevance_reason": "'equal access to information for all States' refers to a proposed UN registry on implementation of decisions — data-sharing, not information integrity.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "LTU",
+    "country": "Lithuania",
+    "relevance": "central",
+    "relevance_reason": "A dedicated paragraph opens 'Attacks on information integrity pose an especially troubling challenge to every society', and the statement returns to it with Russia's disinformation and AI-enabled manipulation.",
+    "summary": "Lithuania devotes a paragraph to attacks on information integrity, saying disinformation, foreign information manipulation and interference and falsification of history erode trust and target journalists, cites Russia's intensified hybrid attacks and disinformation, and says AI enhances the risk.",
+    "framings": [
+      "conflict_security",
+      "targeted",
+      "democracy",
+      "sovereignty",
+      "media_freedom",
+      "ai_tech"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "In recent months, Russia’s war of aggression has led to numerous violations of our air space by 3 combat drones. Russia has also intensified hybrid attacks, disinformation, and sabotage efforts."
+      },
+      {
+        "id": "q2",
+        "passage": "p1",
+        "text": "Attacks on information integrity pose an especially troubling challenge to every society. Disinformation, foreign information manipulation and interference, and the falsification of history erode trust, restrict civic space, and target journalists and human rights defenders."
+      },
+      {
+        "id": "q3",
+        "passage": "p1",
+        "text": "As a result, human rights, democracy, and security suffer. This risk is further enhanced by the development of artificial intelligence."
+      },
+      {
+        "id": "q4",
+        "passage": "p2",
+        "text": "Together, we must ensure that AI serves human dignity, sustainable development, and international security, rather than becoming a new instrument of inequality, manipulation, or conflict."
+      }
+    ],
+    "framing_evidence": {
+      "conflict_security": [
+        "q1",
+        "q3"
+      ],
+      "targeted": [
+        "q1"
+      ],
+      "democracy": [
+        "q2",
+        "q3"
+      ],
+      "sovereignty": [
+        "q2"
+      ],
+      "media_freedom": [
+        "q2"
+      ],
+      "ai_tech": [
+        "q3",
+        "q4"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [
+      "Russia"
+    ],
+    "notes": "Central on the codebook's 'dedicated paragraph' test, though the paragraph is short (four sentences in a ~1,500-word statement); substantive would also be defensible. 'targeted' rests on context: the disinformation sentence follows 'violations of our air space'. sovereignty rests on the phrase 'foreign information manipulation and interference'. Lithuania's AI items (investing in trusted AI capabilities, the Vilnius Convention, contributing to the UN Global Dialogue on AI Governance) concern AI governance generally and are not recorded; q4 is a general AI call in which manipulation is one item, so it is not recorded as a commitment either. '3' in q1 is a page number in the source."
+  },
+  {
+    "iso": "LUX",
+    "country": "Luxembourg",
+    "relevance": "adjacent",
+    "relevance_reason": "Social media is mentioned as a means of connection among young people, alongside declining trust; no reference to false or manipulated information.",
+    "summary": "Luxembourg notes that young people connect across continents through social media and gaming, and that despite being so connected people seem increasingly unable to trust one another; information integrity is not raised.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Millions of young people have virtual friends and acquaintances across continents through social media, gaming and countless other forms of connection. We have never been so connected, and yet we seem increasingly unable to trust one another."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Machine-translated PDF."
+  },
+  {
+    "iso": "FSM",
+    "country": "Micronesia",
+    "relevance": "passing",
+    "relevance_reason": "Misinformation is named once, in a list of risks that digital technologies and AI may heighten, without development.",
+    "summary": "Micronesia lists misinformation, with cyber security threats and data privacy risks, among exposures that digital technologies and AI may heighten without adequate investment, capacity-building and governance, and calls for financing for resilient digital infrastructure with guardrails.",
+    "framings": [
+      "ai_tech",
+      "development_divide"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Digital transformation and artificial intelligence offer significant opportunities to improve public- service delivery, diversify economies, expand market access, and advance climate-resilient development. Although, we are advancing digital connectivity, private-sector development, and trade opportunities, but without adequate investment, capacity-building, and appropriate governance, these technologies may increase inequalities and further heighten exposure to cyber security threats, misinformation, and risks to data privacy."
+      }
+    ],
+    "framing_evidence": {
+      "ai_tech": [
+        "q1"
+      ],
+      "development_divide": [
+        "q1"
+      ]
+    },
+    "commitments": [
+      {
+        "id": "c1",
+        "passage": "p1",
+        "text": "We therefore call upon the international community to strengthen financing for resilient digital infrastructure, with ethical and effective guardrails and governance frameworks.",
+        "type": "call",
+        "theme": "capacity_financing"
+      }
+    ],
+    "attributed_to": [],
+    "notes": "c1 answers the whole list of digital risks, of which misinformation is one; recorded as a call because it follows from that list ('therefore'). 'public- service' is the source's own hyphenation."
+  },
+  {
+    "iso": "MNE",
+    "country": "Montenegro",
+    "relevance": "passing",
+    "relevance_reason": "Hate speech is named once, in a list of what protecting human rights means, without development.",
+    "summary": "Montenegro lists combating discrimination and hate speech, alongside safeguarding independent institutions, free media and civil society, as part of protecting the rights and freedoms of every person.",
+    "framings": [
+      "hate_cohesion"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "That means protecting the rights and freedoms of every person, combating discrimination and hate speech, and safeguarding the independent institutions, free media and civil society on which democratic societies depend."
+      }
+    ],
+    "framing_evidence": {
+      "hate_cohesion": [
+        "q1"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "The clause describes what Montenegro's human-rights commitment 'means' ('Human rights are at the heart of the society we are building at home'); it is not phrased as a pledge or an action, so no commitment is recorded — close call. 'free media' appears as a separate list item, not as a response to information disorder, so media_freedom is not coded. p1 and p3 ('growing polarization') are not information integrity."
+  },
+  {
+    "iso": "NAM",
+    "country": "Namibia",
+    "relevance": "none",
+    "relevance_reason": "The AI passage calls for ethical, human-centred AI in line with the Global Digital Compact, with no reference to false, manipulated or hateful information.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "MKD",
+    "country": "North Macedonia",
+    "relevance": "substantive",
+    "relevance_reason": "A full sentence says humanity has never been so exposed to manipulation, half-truths, fabricated images, propaganda and organized disinformation, and draws a consequence for politics; trust in information is also named as a security factor.",
+    "summary": "North Macedonia says humanity has never been so exposed to manipulation, half-truths, fabricated images, propaganda and organized disinformation, which makes politics harder, and counts trust in the information received every day as part of security.",
+    "framings": [
+      "democracy",
+      "conflict_security"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "Never before has humanity had access to so much knowledge. But never before has it been exposed to so much manipulation, half-truths, fabricated images, propaganda and organized disinformation."
+      },
+      {
+        "id": "q2",
+        "passage": "p2",
+        "text": "That is precisely why politics is entering a new, more difficult and more complex era. Our task is no longer simply to inform our citizens."
+      },
+      {
+        "id": "q3",
+        "passage": "p1",
+        "text": "Security will no longer depend on armies and borders, but also on power grids, data centres, cables, satellites, algorithms and trust in the information we receive every day."
+      }
+    ],
+    "framing_evidence": {
+      "democracy": [
+        "q2"
+      ],
+      "conflict_security": [
+        "q3"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "The passage stops at 'Our task is no longer simply to inform our citizens.'; the full statement continues 'We must earn their trust' and calls for institutions citizens can trust, which supports the democracy framing but falls outside the passage. ai_tech is not coded: 'fabricated images' and 'algorithms' are not tied to AI in the text."
+  },
+  {
+    "iso": "SMR",
+    "country": "San Marino",
+    "relevance": "adjacent",
+    "relevance_reason": "Says journalists, with aid workers, are not legitimate targets in armed conflict — journalist safety in war, not information integrity.",
+    "summary": "San Marino states that aid workers and journalists are not legitimate targets; the point concerns their protection in armed conflict, not information integrity.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Aid workers and journalists are not legitimate targets."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": ""
+  },
+  {
+    "iso": "SRB",
+    "country": "Serbia",
+    "relevance": "passing",
+    "relevance_reason": "Disinformation is named in a list of forms of confrontation between powers, and AI-enabled 'new forms of manipulation' in a list of AI risks; neither is developed.",
+    "summary": "Serbia lists disinformation and attempts to influence other societies among the forms confrontation between powers is taking, and says AI can enable new forms of manipulation.",
+    "framings": [
+      "conflict_security",
+      "sovereignty",
+      "ai_tech"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "Confrontations are increasingly taking the form of economic pressure, technological restrictions, competition for resources and markets, cyberattacks, disinformation and attempts to influence other societies."
+      },
+      {
+        "id": "q2",
+        "passage": "p2",
+        "text": "It can also deepen existing inequalities, enable new forms of manipulation and create security risks that we could not even have imagined only a few years ago."
+      }
+    ],
+    "framing_evidence": {
+      "conflict_security": [
+        "q1"
+      ],
+      "sovereignty": [
+        "q1"
+      ],
+      "ai_tech": [
+        "q2"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "'manipulation' in q2 is not specified as information manipulation. sovereignty rests on 'attempts to influence other societies' listed beside disinformation. Serbia's 2025 GPAI chairmanship and the Belgrade Ministerial Declaration concern AI governance generally and are not recorded as information-integrity commitments."
+  },
+  {
+    "iso": "SDN",
+    "country": "Sudan",
+    "relevance": "substantive",
+    "relevance_reason": "A specific accusation, with actor, channel and purpose: the militia's sponsors use regionally funded platforms to promote misleading information and fabricated accusations against Sudan's armed forces.",
+    "summary": "Sudan accuses the militia's sponsors of fabricating accusations against the Sudanese Armed Forces, backed by regionally funded platforms promoting misleading information, false accusations and fabricated condemnations to undermine the armed forces.",
+    "framings": [
+      "targeted",
+      "conflict_security"
+    ],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p2",
+        "text": "Those same actors also sought, in a systematic manner, to bring in foreign mercenaries and provide political cover for the militia’s political wing, while fabricating accusations against the Sudanese Armed Forces, which are supported by regionally funded platforms belonging to the militia’s sponsors, promoting misleading information, false accusations and fabricated condemnations in order to undermine our valiant professional armed forces"
+      }
+    ],
+    "framing_evidence": {
+      "targeted": [
+        "q1"
+      ],
+      "conflict_security": [
+        "q1"
+      ]
+    },
+    "commitments": [],
+    "attributed_to": [
+      "the militia’s sponsors",
+      "regionally funded platforms belonging to the militia’s sponsors"
+    ],
+    "notes": "Machine-translated PDF; the sentence is long and 'which are supported by regionally funded platforms' is syntactically ambiguous, but the attribution to platforms of the militia's sponsors is clear. 'Those same actors' refers back to 'the sponsors' in the preceding sentence. The quote is a span of one very long sentence (cut at 'armed forces' to stay under 70 words). p1 denounces 'the misleading narrative of equivalence between a national army and a terrorist militia' — a contested characterisation of the conflict rather than an information campaign, so it is not cited."
+  },
+  {
+    "iso": "SUR",
+    "country": "Suriname",
+    "relevance": "adjacent",
+    "relevance_reason": "Says diversity is 'manipulated as a source of division' — social cohesion, with no reference to information, speech or media.",
+    "summary": "Suriname says diversity is too often manipulated as a source of division and that it has chosen to recognise its peoples' distinct histories while strengthening their unity; no reference to information, speech or media.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "At a time when diversity is too often manipulated as a source of division, Suriname has chosen the path to recognize the distinct histories of its people while strengthening their unity and their shared responsibility for the future."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Close call between adjacent and none: 'manipulated' refers to the political use of diversity, not to manipulation of information."
+  },
+  {
+    "iso": "TON",
+    "country": "Tonga",
+    "relevance": "adjacent",
+    "relevance_reason": "Online child protection and data sovereignty — digital safety, not information integrity.",
+    "summary": "Tonga says it will protect children online and retain sovereignty over its national data; the point is online safety and data, not false, manipulated or hateful information.",
+    "framings": [],
+    "quotes": [
+      {
+        "id": "q1",
+        "passage": "p1",
+        "text": "We will protect children online and retain sovereignty over our national data."
+      }
+    ],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "Phrased as a pledge, but it concerns online child protection and data sovereignty, so it is not recorded as an information-integrity commitment (adjacent records carry none)."
+  },
+  {
+    "iso": "USA",
+    "country": "United States",
+    "relevance": "none",
+    "relevance_reason": "'fake' refers to the word 'artificial' in 'artificial intelligence'; the passage rejects 'a globalist scheme to control' AI and says nothing about false information.",
+    "summary": "",
+    "framings": [],
+    "quotes": [],
+    "framing_evidence": {},
+    "commitments": [],
+    "attributed_to": [],
+    "notes": "UN automatic transcript."
+  }
+]

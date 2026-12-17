@@ -1,0 +1,158 @@
+[
+  {
+    "iso": "AGO",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "AUT",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "BRB",
+    "verdict": "revised",
+    "changes": [
+      "Added quote q2 (full statement, 'Artificial intelligence … the distortion of truth'): a second AI-risk mention outside the passages, and the only quote that names AI, so ai_tech now rests on quoted text (rule 8.4).",
+      "Added quote q3 (full statement, 'people, who no longer agree on the same facts or trust the same institutions') and framing democracy on it: loss of shared facts and institutional trust is the social-trust framing.",
+      "Rewrote relevance_reason, summary and notes to cover the three mentions; relevance stays passing (each is a clause in a list, rule 8.6)."
+    ]
+  },
+  {
+    "iso": "BGR",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "BFA",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "CHL",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "EGY",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "FJI",
+    "verdict": "revised",
+    "changes": [
+      "Trimmed q1 to the list sentence, dropping the session-theme sentence: the coder's note said democracy rested only on the theme 'Restoring Trust', which rule 8.4 forbids; the framing is kept as the nearest fit for 'an information environment corroded by disinformation' (public debate), and flagged weak.",
+      "Rewrote summary (it described the theme sentence no longer quoted) and notes accordingly."
+    ]
+  },
+  {
+    "iso": "DEU",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "GHA",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "GUY",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "ISL",
+    "verdict": "revised",
+    "changes": [
+      "Added quote q4 (full statement, 'Leaders who deny or distort science should explain themselves…') as evidence for health_climate_science: the coder saw it outside the passages but did not quote it, so the framing rested on 'science' in q1 alone.",
+      "Added 'leaders who deny or distort science' to attributed_to: the statement names them in its own words as distorting science.",
+      "Rewrote summary to include the climate-science point (43 words) and updated notes."
+    ]
+  },
+  {
+    "iso": "ITA",
+    "verdict": "revised",
+    "changes": [
+      "Relevance passing → substantive: 'Falsifying and manipulating reality will become easier.' is a full standalone sentence making a specific point, not a clause in a list (rule 8.6); consistent with Germany's comparable AI-risk sentence coded substantive.",
+      "Added quote q2 (full statement, 'the artificial intelligence revolution') and cited it for ai_tech: q1 does not name AI and the coder's note said the framing rested on surrounding context (rule 8.4).",
+      "Updated relevance_reason and notes."
+    ]
+  },
+  {
+    "iso": "JAM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "LVA",
+    "verdict": "revised",
+    "changes": [
+      "Relevance passing → substantive: q2 is a full sentence making a specific accusation (actor, venue, target), not a clause in a list; rule 8.6 places that at substantive. The coder had flagged the close call.",
+      "Updated relevance_reason and notes."
+    ]
+  },
+  {
+    "iso": "MHL",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "MRT",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "MDA",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "MCO",
+    "verdict": "revised",
+    "changes": [
+      "Removed commitment c1 (support for the Global Digital Compact and an AI normative framework): the coder recorded it while noting it is not linked to disinformation in the text; rule 8.2 records GDC/AI support only when the statement makes that link.",
+      "Removed the GDC clause from the summary and updated notes accordingly."
+    ]
+  },
+  {
+    "iso": "NGA",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "ROU",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "WSM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "SGP",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "SOM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "TUN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "VEN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "ZWE",
+    "verdict": "confirmed",
+    "changes": []
+  }
+]

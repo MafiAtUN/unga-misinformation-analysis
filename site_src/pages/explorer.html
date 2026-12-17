@@ -1,0 +1,28 @@
+<!--{"title":"Search the record","nav":"explorer","desc":"Search every mention of misinformation, disinformation, hate speech, propaganda and related terms in UN General Debate statements, 1946–2026, in context.","script":"explorer.js"}-->
+<section class="hero" style="padding-bottom:28px">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Search the record</p>
+      <h1 style="font-size:clamp(38px,5.4vw,80px)">Every mention, <em>in its sentence</em></h1>
+      <p class="lede">All <b data-stat="n">—</b> matches behind every chart on this site, each with the words around it. Filter by term, years or delegation, or search inside the passages. Results link to the country record.</p>
+    </div>
+    <aside class="hero-aside"><dl>
+      <div><dt>Showing</dt><dd><span id="x-count">—</span><small id="x-sub">mentions</small></dd></div>
+    </dl></aside>
+  </div>
+</section>
+<section style="padding-bottom:72px">
+  <div class="wrap">
+    <div class="controls" role="search" aria-label="Search the record">
+      <label class="ctl"><span>Words</span><input type="search" id="x-q" placeholder="e.g. election, Africa, social media" style="width:210px"></label>
+      <label class="ctl"><span>Term</span><select id="x-term"><option value="">Any term</option></select></label>
+      <label class="ctl"><span>Delegation</span><select id="x-iso"><option value="">Any</option></select></label>
+      <span class="ctl"><span>Years</span><select id="x-from" aria-label="From year"></select><span aria-hidden="true">–</span><select id="x-to" aria-label="To year"></select></span>
+      <span class="ctl"><span>Order</span><span id="x-sort"></span></span>
+      <button class="btn ghost" id="x-csv" type="button" style="margin-left:auto">Download CSV</button>
+    </div>
+    <div class="chart" id="x-hist" style="margin:6px 0 22px"></div>
+    <ol id="x-results" style="list-style:none;margin:0;padding:0"></ol>
+    <p id="x-more" style="margin-top:18px"></p>
+  </div>
+</section>

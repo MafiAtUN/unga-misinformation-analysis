@@ -1,0 +1,43 @@
+{
+ "run_at": "17 December 2026",
+ "total": 46,
+ "passed": 46,
+ "checks": [
+  {
+   "name": "Matching rules",
+   "proves": "Every pattern catches the phrases it should and none of the traps, such as “a false choice” or “propagandist”.",
+   "ok": true,
+   "detail": "25 of 25 tests"
+  },
+  {
+   "name": "Data reconciles with the corpus",
+   "proves": "Two engines (DuckDB and Python) count every term in every statement identically, and every year, country and mention total adds up.",
+   "ok": true,
+   "detail": "7 of 7 tests"
+  },
+  {
+   "name": "Numbers in the page copy",
+   "proves": "Every number written into a sentence on this site is re-derived from the data, and the 81st-session coding verifies.",
+   "ok": true,
+   "detail": "14 of 14 tests"
+  },
+  {
+   "name": "Every quotation is verbatim",
+   "proves": "All 166 quotations and commitments on the 81st-session pages are exact spans of the statement they quote, and every code is one the codebook defines.",
+   "ok": true,
+   "detail": "0 problems"
+  },
+  {
+   "name": "Every 81st-session statement is accounted for",
+   "proves": "All 194 statements have a record, and every record coded from a candidate passage was independently reviewed.",
+   "ok": true,
+   "detail": "194 of 194"
+  },
+  {
+   "name": "The tests fail when the data is wrong",
+   "proves": "4 published data files were each altered once and the suite run again: one mention count in one statement: 3 tests failed; the 2023 count of statements using the vocabulary: 2 tests failed; one delegation’s 81st-session reading: 2 tests failed; one mention removed from the search index: 1 test failed. Files restored afterwards.",
+   "ok": true,
+   "detail": "4 of 4 alterations caught"
+  }
+ ]
+}

@@ -1,0 +1,757 @@
+[
+ {
+  "iso": "BGD",
+  "country": "Bangladesh",
+  "relevance": "adjacent",
+  "relevance_reason": "AI and social media appear only as technologies whose benefits should be harnessed through a UN policy framework; nothing on mis/disinformation, hate speech or manipulation. p1 matched only on 'lie'.",
+  "summary": "Called on the United Nations to adopt a policy framework so that the benefits of artificial intelligence and social media can be harnessed positively across countries; it did not address information integrity.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p2",
+    "text": "It is now time for the United Nations to adopt an effective policy framework so that the benefits of the development and rapid expansion of artificial intelligence and social media can be harnessed positively across countries."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "BIH",
+  "country": "Bosnia and Herzegovina",
+  "relevance": "passing",
+  "relevance_reason": "Combating hate speech is one bullet in a list of priorities Member States are called on to focus on, without development.",
+  "summary": "Listed combating hate speech and all forms of discrimination among the priorities it called on all UN Member States to focus on.",
+  "framings": [
+   "hate_cohesion"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "We in Bosnia and Herzegovina call upon all UN Member States to focus on: ▪ reaffirming relations between states on the basis of international law; ▪ ensuring respect for human rights and fundamental freedoms; ▪ promoting peace and social progress; ▪ combating hate speech and all forms of discrimination;"
+   }
+  ],
+  "framing_evidence": {
+   "hate_cohesion": [
+    "q1"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p1",
+    "text": "We in Bosnia and Herzegovina call upon all UN Member States to focus on: ▪ reaffirming relations between states on the basis of international law; ▪ ensuring respect for human rights and fundamental freedoms; ▪ promoting peace and social progress; ▪ combating hate speech and all forms of discrimination; ▪ strengthening policies for the prevention of genocide, crimes against humanity and other war crimes; ▪ advancing the rights of women and children; 4 ▪ and strengthening gender equality, better healthcare and education.",
+    "type": "call",
+    "theme": "international_cooperation"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "The commitment is the whole call sentence, which lists many priorities besides hate speech. p2 says the people of Bosnia and Herzegovina 'have been victims of lies, yet they continue to fight for the truth'; review checked the full statement and nothing in it says what the lies were or who spread them, so 'targeted' is still not assigned. The passage on Serbia's 'institutional glorification' of Ratko Mladić is not framed as hate speech or propaganda and is not coded."
+ },
+ {
+  "iso": "COM",
+  "country": "Comoros",
+  "relevance": "none",
+  "relevance_reason": "'Narrative' refers to France's political position on Mayotte in a territorial dispute; the claim is not called false and nothing concerns information integrity.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "EST",
+  "country": "Estonia",
+  "relevance": "passing",
+  "relevance_reason": "Media freedom, journalists and media literacy are named in one clause as commitments within the human rights section, without reference to information disorder.",
+  "summary": "Citing its ranking among the top three for press freedom, stated a commitment to journalists, promoting media freedom and enhancing media literacy, within its human rights priorities.",
+  "framings": [
+   "media_freedom",
+   "literacy_resilience"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "As a country ranked among the world’s top three for press freedom, we are committed journalists and to promoting media freedom, protecting enhancing media literacy."
+   }
+  ],
+  "framing_evidence": {
+   "media_freedom": [
+    "q1"
+   ],
+   "literacy_resilience": [
+    "q1"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p1",
+    "text": "As a country ranked among the world’s top three for press freedom, we are committed journalists and to promoting media freedom, protecting enhancing media literacy.",
+    "type": "pledge",
+    "theme": "media_freedom"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "PDF text extraction garbles the key sentence ('we are committed journalists and to promoting media freedom, protecting enhancing media literacy'); it appears to read 'committed to protecting journalists ... enhancing media literacy'. Quoted as extracted. Close call passing vs adjacent ('press freedom in general'): coded passing because media literacy is a named information-integrity response. The commitment also covers media literacy (education_literacy); one theme allowed, media_freedom chosen."
+ },
+ {
+  "iso": "EU",
+  "country": "European Union",
+  "relevance": "adjacent",
+  "relevance_reason": "Discusses AI governance and the Global Digital Compact without mentioning disinformation or the information ecosystem; 'polarization' is geopolitical.",
+  "summary": "Called for AI that serves humanity and for the UN to set global AI standards through the Global Digital Compact, the Independent International Scientific Panel and the Global Dialogue on AI governance; information integrity not addressed.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "The artificial intelligence industry cannot be regulated by a few major global companies, and the United Nations must play a central role in setting global standards through the United Nations Global Digital Compact, the Independent International Scientific Panel, and the Global Dialogue on AI governance."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "UN automatic transcript (un_transcript_en)."
+ },
+ {
+  "iso": "GRC",
+  "country": "Greece",
+  "relevance": "passing",
+  "relevance_reason": "A single clause says public trust is being eroded in the echo chambers of social media; not developed.",
+  "summary": "Said, in one clause, that governments are challenged by populists and extremists and that public trust is being eroded in the echo chambers of social media.",
+  "framings": [
+   "democracy"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "At a time when the effectiveness of governments all over the world is being challenged by populists and extremists and public trust is being eroded in the echo chambers of social media, Greece serves as an example that sound reform-oriented policies can deliver real results for people and improve their lives"
+   }
+  ],
+  "framing_evidence": {
+   "democracy": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "p2 argues that voluntary self-regulation of AI by big tech companies is naive, but does not link AI to disinformation or manipulation; not coded. 'Foreign interference' in p1 concerns the war in Sudan, not information."
+ },
+ {
+  "iso": "GTM",
+  "country": "Guatemala",
+  "relevance": "adjacent",
+  "relevance_reason": "Freedom of expression appears only as one general pillar of democracy, akin to press freedom in general.",
+  "summary": "Listed freedom of expression among the elements on which democracy rests; nothing on disinformation or the information ecosystem.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "A democracy rests on free elections, legitimate institutions, the separation of powers, freedom of expression, public participation, transparency and accountability"
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "UN automatic transcript (un_transcript_en); the missing full stop after 'accountability' is in the source."
+ },
+ {
+  "iso": "KEN",
+  "country": "Kenya",
+  "relevance": "none",
+  "relevance_reason": "Matched only on 'lies' ('Behind these numbers lies a simple reality'), in a passage on sovereign debt.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "KIR",
+  "country": "Kiribati",
+  "relevance": "passing",
+  "relevance_reason": "'Online harms' is named as one item in a list of digital-domain threats that island States face; not developed (rule 8.6: a clause inside a list stays passing).",
+  "summary": "Listed online harms, with cybercrime, critical infrastructure attacks and ransomware, among threats that island States with limited redundancy and technical capacity face and that can undermine security and development.",
+  "framings": [
+   "conflict_security",
+   "development_divide"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "With limited redundancy and technical capacity, island States face threats including cybercrime, critical infrastructure attacks, ransomware and online harms that can undermine security and development."
+   }
+  ],
+  "framing_evidence": {
+   "conflict_security": [
+    "q1"
+   ],
+   "development_divide": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "Close call passing vs adjacent. Online harms is not cybercrime (the list names both separately), and the codebook treats online harms as information integrity (rule 8.2 groups it with disinformation and hate speech), so a list mention is passing. The section opens 'Peace and security must also keep pace with emerging threats in the digital domain.'"
+ },
+ {
+  "iso": "LAO",
+  "country": "Laos",
+  "relevance": "adjacent",
+  "relevance_reason": "Mentions the Global Digital Compact only in relation to narrowing the digital divide, not information integrity.",
+  "summary": "Said implementation of the Pact for the Future and the Global Digital Compact must focus on narrowing the digital divide.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "The implementation of the Pact for the Future and the Global Digital Compact must focus on narrowing the digital divide."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "LBN",
+  "country": "Lebanon",
+  "relevance": "none",
+  "relevance_reason": "Matched only on 'lies' ('The problem lies not in the absence of rules'); nothing on information integrity.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "LBR",
+  "country": "Liberia",
+  "relevance": "adjacent",
+  "relevance_reason": "Digital literacy is framed as economic skills and algorithms as a development concern; nothing on mis/disinformation or the information ecosystem.",
+  "summary": "Called for digital literacy so youth become co-creators in the digital economy, welcomed the Secretary-General's Independent International Scientific Panel on AI and joined calls for AI regulation; information integrity not addressed.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "We must equip our youth with Stem education, digital literacy and technical training so they become co-creators in the global digital economy, not just consumers."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "UN automatic transcript (un_transcript_en)."
+ },
+ {
+  "iso": "LBY",
+  "country": "Libya",
+  "relevance": "none",
+  "relevance_reason": "Matched on 'polarizations' (political division inside Libya); nothing on information integrity.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "Machine-translated (mt_pdf) text whose word order is badly scrambled throughout the passage; read as far as legible, it concerns sovereignty, elections and the political process."
+ },
+ {
+  "iso": "MWI",
+  "country": "Malawi",
+  "relevance": "none",
+  "relevance_reason": "Matched only on 'lies' ('lies in strengthening global health security'); nothing on information integrity.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "MLT",
+  "country": "Malta",
+  "relevance": "substantive",
+  "relevance_reason": "Two separate full-sentence points: disinformation as a security threat on a 'new frontline', and disinformation fuelling 'the deniers' in a passage on extreme weather.",
+  "summary": "Backed the Global Digital Compact and listed disinformation among threats on 'the new frontline in global conflict and disruption'; calling man-made climate change the greatest threat, urged standing firm against 'the torrent of disinformation that fuels the deniers'.",
+  "framings": [
+   "conflict_security",
+   "health_climate_science",
+   "platforms_governance"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "So Malta, my country, wholeheartedly supports the implementation of the global Digital Compact and wider UN efforts to strengthen international digital cooperation. To fragment is to fail, and that applies equally to fighting the new threats from the new frontline in global conflict and disruption."
+   },
+   {
+    "id": "q2",
+    "passage": "p1",
+    "text": "Cyber attacks, attacks on critical infrastructure, disinformation, the cutting of the underwater cables that connect us all to each other. These are not theoretical threats."
+   },
+   {
+    "id": "q3",
+    "passage": "full",
+    "text": "And alongside spreading conflict and the dangers of uncontrolled technology, the greatest threat to us all, and especially island nations like Malta, is man made climate change."
+   },
+   {
+    "id": "q4",
+    "passage": "p2",
+    "text": "Stand firm against the torrent of disinformation that fuels the deniers. Stand firm against the vested interests that seek to block effective action."
+   }
+  ],
+  "framing_evidence": {
+   "conflict_security": [
+    "q1",
+    "q2"
+   ],
+   "health_climate_science": [
+    "q3",
+    "q4"
+   ],
+   "platforms_governance": [
+    "q1"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p1",
+    "text": "So Malta, my country, wholeheartedly supports the implementation of the global Digital Compact and wider UN efforts to strengthen international digital cooperation.",
+    "type": "support",
+    "theme": "un_frameworks"
+   },
+   {
+    "id": "c2",
+    "passage": "p2",
+    "text": "Stand firm against the torrent of disinformation that fuels the deniers.",
+    "type": "call",
+    "theme": "international_cooperation"
+   },
+   {
+    "id": "c3",
+    "passage": "full",
+    "text": "Tackling them must be a priority. The priority for this United Nations.",
+    "type": "call",
+    "theme": "un_frameworks"
+   },
+   {
+    "id": "c4",
+    "passage": "full",
+    "text": "We need to embrace every emerging technology that can help us fend off those threats and build our digital resilience today.",
+    "type": "call",
+    "theme": "capacity_financing"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "UN automatic transcript (un_transcript_en). q3 is the sentence naming 'man made climate change', two sentences before p2, so the climate reading of 'the deniers' rests on quoted text rather than context. c1 (GDC support) is tied to disinformation by 'that applies equally to fighting the new threats' (rule 8.2). c3 and c4 refer back to the list of threats that names disinformation ('Tackling them', 'those threats'); both are calls (rule 8.3). c2's theme is the nearest fit for a general exhortation."
+ },
+ {
+  "iso": "MEX",
+  "country": "Mexico",
+  "relevance": "none",
+  "relevance_reason": "Matched on 'global polarization' (geopolitical context of UN reform); nothing on information integrity.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "NER",
+  "country": "Niger",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence (not a list item) says the idea of a poor Africa 'has been maintained through propaganda', and the Sahel passage develops it: the former colonial powers 'want us to believe' and 'want to convince us' to accept French tutelage (rule 8.6).",
+  "summary": "Asked how trust can be restored when the idea of a poor Africa 'has been maintained through propaganda', and said former colonial powers coveting the Sahel's resources want it to believe it cannot govern itself and to accept the tutelage of France and its allies.",
+  "framings": [
+   "targeted",
+   "sovereignty"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "How can trust be restored when, for decades, the idea of a poor Africa has been maintained through propaganda, condemned to survive thanks to the assistance of a so-called international generosity, while its wealth is stolen and/or sequestered for the benefit of other agendas?"
+   },
+   {
+    "id": "q2",
+    "passage": "p2",
+    "text": "The uranium of the Niger, the gold of Mali and Burkina Faso, lithium, gas, oil and so many other riches continue to make the former colonial powers salivate. They want us to believe that we are incapable of governing ourselves, of producing, of thinking and of defending ourselves."
+   },
+   {
+    "id": "q3",
+    "passage": "full",
+    "text": "They want to convince us that we have neither the science, nor the intelligence, nor the sovereignty to build something precious by and for ourselves and that, consequently, we should accept the tutelage of Emmanuel Macron’s France and its allies; a France that very often acts through local proxies, networks and complicities."
+   }
+  ],
+  "framing_evidence": {
+   "targeted": [
+    "q1",
+    "q2"
+   ],
+   "sovereignty": [
+    "q2",
+    "q3"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "Machine translation (mt_pdf). The propaganda in q1 is not attributed to anyone; q2 and q3 say the former colonial powers want to make the Sahel believe it cannot govern itself and should accept 'the tutelage of Emmanuel Macron's France and its allies', but do not call this propaganda or disinformation, so attributed_to is left empty rather than inferred. The confederation's 'television channel, a press agency and a common radio station carry our voice' is not tied to propaganda or disinformation and is not recorded as a commitment."
+ },
+ {
+  "iso": "NOR",
+  "country": "Norway",
+  "relevance": "none",
+  "relevance_reason": "Polarisation is named as a democratic trend with no reference to information, media, speech or disinformation: a false positive of the recall cue.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "OMN",
+  "country": "Oman",
+  "relevance": "central",
+  "relevance_reason": "A dedicated paragraph, set apart under its own salutation, reports the Muscat Plan against hate speech and incitement and a follow-up event (rule 8.6: a dedicated paragraph, even a short one, is central).",
+  "summary": "Reported launching the Muscat Plan to counter hate speech, genocide and incitement, inaugurated by the Secretary-General at UN Headquarters, and announced that Muscat will host an International Day for Tolerance event next November, building on that approach.",
+  "framings": [
+   "hate_cohesion",
+   "un_multilateralism"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "The Sultanate of Oman launched the Muscat Plan to counter hate speech, genocide, and the crimes of incitement thereto, through an initiative inaugurated by His Excellency the Secretary-General of the United Nations, with broad international participation here at United Nations Headquarters in New York on the eleventh of last June."
+   },
+   {
+    "id": "q2",
+    "passage": "p1",
+    "text": "Building on this approach, the city of Muscat will host, next November, an event marking the International Day for Tolerance, as part of a path we hope will open horizons for further initiatives and partnerships, in cooperation with the international community and the United Nations."
+   }
+  ],
+  "framing_evidence": {
+   "hate_cohesion": [
+    "q1"
+   ],
+   "un_multilateralism": [
+    "q1",
+    "q2"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p1",
+    "text": "The Sultanate of Oman launched the Muscat Plan to counter hate speech, genocide, and the crimes of incitement thereto, through an initiative inaugurated by His Excellency the Secretary-General of the United Nations, with broad international participation here at United Nations Headquarters in New York on the eleventh of last June.",
+    "type": "action",
+    "theme": "institutions_programmes"
+   },
+   {
+    "id": "c2",
+    "passage": "p1",
+    "text": "Building on this approach, the city of Muscat will host, next November, an event marking the International Day for Tolerance, as part of a path we hope will open horizons for further initiatives and partnerships, in cooperation with the international community and the United Nations.",
+    "type": "pledge",
+    "theme": "international_cooperation"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "The Tolerance Day event (c2) is counted as information-integrity related because the text presents it as 'Building on this approach', i.e. the Muscat Plan against hate speech (rule 8.2). Central rests on the dedicated paragraph, not on length."
+ },
+ {
+  "iso": "POL",
+  "country": "Poland",
+  "relevance": "substantive",
+  "relevance_reason": "Several full sentences treat AI-enabled manipulation and algorithmic influence as threats to security and to the integrity of democratic processes.",
+  "summary": "Warned that humans may become 'objects of algorithmic influence', said AI 'must not be used as a tool for destabilization, manipulation', and proposed considering an enforceable agreement protecting national security and 'the integrity of democratic processes'.",
+  "framings": [
+   "ai_tech",
+   "democracy",
+   "conflict_security"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p3",
+    "text": "This raises the question of whether, in a world of advancing artificial intelligence, humans will remain subjects or become merely objects of algorithmic influence."
+   },
+   {
+    "id": "q2",
+    "passage": "p3",
+    "text": "Artificial intelligence must not be used as a tool for destabilization, manipulation, or undermining the international order."
+   },
+   {
+    "id": "q3",
+    "passage": "p3",
+    "text": "We should therefore consider developing an agreement—clear, specific, and enforceable—that sets limits on the use of such technologies."
+   },
+   {
+    "id": "q4",
+    "passage": "p3",
+    "text": "One that One that will not allow for the undermining of national security, the integrity of democratic processes, or fundamental rights. Technology must serve humanity and the truth, not chaos and manipulation."
+   }
+  ],
+  "framing_evidence": {
+   "ai_tech": [
+    "q1",
+    "q2"
+   ],
+   "democracy": [
+    "q4"
+   ],
+   "conflict_security": [
+    "q2",
+    "q4"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p3",
+    "text": "We should therefore consider developing an agreement—clear, specific, and enforceable—that sets limits on the use of such technologies.",
+    "type": "call",
+    "theme": "ai_governance"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "PDF extraction scrambles some words in p3 (e.g. 'One that One that', stray 'international' before 'We should'); quoted as extracted. p2's 'a system based on lies and violence' describes the former communist regime historically and is not coded; p1 matched only on 'lies'. Review: the full statement also describes, in its passage on Russia, a 'hybrid war' of 'sabotage, cyberattacks, and destabilization operations' whose goal is to 'undermine public trust'; information, disinformation or propaganda is not named there, so it is not coded."
+ },
+ {
+  "iso": "QAT",
+  "country": "Qatar",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence accuses Israeli leaders of resorting to conspiracy theories and of accusing other states of creating their negative image, followed by a rebuttal.",
+  "summary": "Said that as global revulsion grows, Israeli leaders resort to accusations of antisemitism and 'conspiracy theories', accusing other states of creating their negative image, although images of crimes in Gaza have circulated worldwide; also noted displacement being called 'migration'.",
+  "framings": [
+   "conflict_security"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p2",
+    "text": "Yet the catastrophe continues, and Israeli leaders have now begun to openly proclaim that the most appropriate solution is to displace the population, which they call “migration.”"
+   },
+   {
+    "id": "q2",
+    "passage": "p2",
+    "text": "When the extent of global public revulsion at the practices of the Israeli occupation becomes evident, instead of looking in the mirror, they resort to hurling accusations indiscriminately in all directions — at times invoking accusations of antisemitism, and at others resorting to conspiracy theories and accusing other powers and states of creating their negative image."
+   },
+   {
+    "id": "q3",
+    "passage": "p2",
+    "text": "It’s as though there were no means of communication; as though Israeli soldiers had not boasted, through both sound and visuals, of their crimes; and as though images of the crimes against humanity committed in Gaza had not been circulated by an entire generation of young people across the world, east and west."
+   }
+  ],
+  "framing_evidence": {
+   "conflict_security": [
+    "q2",
+    "q3"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [
+   "Israeli leaders"
+  ],
+  "notes": "attributed_to: 'they' in the conspiracy-theories sentence (q2) refers back to 'Israeli leaders' in the preceding sentence (q1). 'targeted' was considered but not assigned: Qatar does not say it is itself among the 'other powers and states' accused. p1 matched only on 'lies'."
+ },
+ {
+  "iso": "LCA",
+  "country": "Saint Lucia",
+  "relevance": "passing",
+  "relevance_reason": "Disinformation is one item in a list of digital-governance demands, without development.",
+  "summary": "Among calls for global digital rules, sought 'protection from surveillance, disinformation and cyber exploitation', transparent algorithms, and meaningful participation by small states in shaping those rules.",
+  "framings": [
+   "platforms_governance",
+   "development_divide"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "Saint Lucia therefore calls for strong global standards on data protection, privacy and artificial intelligence; equitable access to digital infrastructure, cybersecurity and affordable connectivity; fair technology transfer; transparent algorithms; protection from surveillance, disinformation and cyber exploitation; and meaningful participation by small states in shaping global digital rules."
+   }
+  ],
+  "framing_evidence": {
+   "platforms_governance": [
+    "q1"
+   ],
+   "development_divide": [
+    "q1"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p1",
+    "text": "Saint Lucia therefore calls for strong global standards on data protection, privacy and artificial intelligence; equitable access to digital infrastructure, cybersecurity and affordable connectivity; fair technology transfer; transparent algorithms; protection from surveillance, disinformation and cyber exploitation; and meaningful participation by small states in shaping global digital rules.",
+    "type": "call",
+    "theme": "legislation_regulation"
+   }
+  ],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "SVN",
+  "country": "Slovenia",
+  "relevance": "none",
+  "relevance_reason": "Matched only on 'journalists', listed among supporters of a genocide-prevention initiative; nothing on information integrity.",
+  "summary": "",
+  "framings": [],
+  "quotes": [],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "ESP",
+  "country": "Spain",
+  "relevance": "passing",
+  "relevance_reason": "Disinformation is one of three named drivers of a migration crisis, in a clause; regulation of social networks is called for separately.",
+  "summary": "Called for strict regulation of 'techno-oligarchs' to control the functioning of social networks and AI, and said inequality, desperation and disinformation have fuelled the irregular migration crisis Ceuta is experiencing.",
+  "framings": [
+   "platforms_governance"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "And we have to impose strict regulation on the techno-oligarchs to control the functioning of social networks and the development of Artificial Intelligence."
+   },
+   {
+    "id": "q2",
+    "passage": "p2",
+    "text": "Not even at moments as difficult as the one Ceuta is experiencing today, where inequality, desperation and disinformation have fuelled one of the biggest irregular migration crises of recent years."
+   }
+  ],
+  "framing_evidence": {
+   "platforms_governance": [
+    "q1"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p1",
+    "text": "And we have to impose strict regulation on the techno-oligarchs to control the functioning of social networks and the development of Artificial Intelligence.",
+    "type": "call",
+    "theme": "platform_accountability"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "Machine translation (mt_pdf). Close call: the platform-regulation sentence (q1, the basis for platforms_governance and c1) does not itself mention disinformation. No framing code fits disinformation as a driver of irregular migration (q2); hate_cohesion was considered because the next sentence warns against turning 'the migrant into the enemy', but not assigned."
+ },
+ {
+  "iso": "TLS",
+  "country": "Timor-Leste",
+  "relevance": "adjacent",
+  "relevance_reason": "Refers to the abundance of information about the killing of Palestinians, not to its integrity, falsity or manipulation.",
+  "summary": "Said indifference to the killing of Palestinians is not a lack of information, since 'We are drowning in information', but a lack of feeling.",
+  "framings": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "This is not a lack of information. We are drowning in information."
+   }
+  ],
+  "framing_evidence": {},
+  "commitments": [],
+  "attributed_to": [],
+  "notes": ""
+ },
+ {
+  "iso": "TTO",
+  "country": "Trinidad and Tobago",
+  "relevance": "passing",
+  "relevance_reason": "Disinformation and deepfakes are items in a list of technology-related threats to international peace and security.",
+  "summary": "Pledged to encourage greater consideration of the implications of superintelligence and emerging technologies for international peace and security, listing 'disinformation and deepfakes' among them.",
+  "framings": [
+   "conflict_security",
+   "ai_tech"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p2",
+    "text": "On the priority area of Super Intelligence and Global Security, Trinidad and Tobago will encourage greater consideration of implications of SI and emerging technologies for international peace and security, including cyberattacks, disinformation and deepfakes, autonomous the Page 6 of 9 weapons, criminal misuse of SI and threats to critical infrastructure."
+   }
+  ],
+  "framing_evidence": {
+   "conflict_security": [
+    "q1"
+   ],
+   "ai_tech": [
+    "q1"
+   ]
+  },
+  "commitments": [
+   {
+    "id": "c1",
+    "passage": "p2",
+    "text": "On the priority area of Super Intelligence and Global Security, Trinidad and Tobago will encourage greater consideration of implications of SI and emerging technologies for international peace and security, including cyberattacks, disinformation and deepfakes, autonomous the Page 6 of 9 weapons, criminal misuse of SI and threats to critical infrastructure.",
+    "type": "pledge",
+    "theme": "ai_governance"
+   }
+  ],
+  "attributed_to": [],
+  "notes": "'autonomous the Page 6 of 9 weapons' is a PDF page-footer artifact, quoted as extracted. Surrounding passages place this among its Security Council priorities. p1 matched only on 'lies'."
+ },
+ {
+  "iso": "UZB",
+  "country": "Uzbekistan",
+  "relevance": "substantive",
+  "relevance_reason": "A full sentence makes a specific point: social networks and artificial intelligence are spreading hatred and stereotypes at a rapid pace; the next sentence turns to intercultural dialogue and tolerance.",
+  "summary": "Said social networks and artificial intelligence are spreading hatred and stereotypes at a rapid pace, then said Uzbekistan will continue international cooperation on dialogue between cultures and religions, enlightenment and tolerance.",
+  "framings": [
+   "hate_cohesion",
+   "ai_tech"
+  ],
+  "quotes": [
+   {
+    "id": "q1",
+    "passage": "p1",
+    "text": "Today, in an era when social networks and artificial intelligence are spreading hatred and stereotypes at a rapid pace, it is important to remind this truth once again."
+   },
+   {
+    "id": "q2",
+    "passage": "p1",
+    "text": "Uzbekistan will consistently continue international cooperation aimed at strengthening dialogue between cultures and religions, enlightenment, and tolerance."
+   }
+  ],
+  "framing_evidence": {
+   "hate_cohesion": [
+    "q1",
+    "q2"
+   ],
+   "ai_tech": [
+    "q1"
+   ]
+  },
+  "commitments": [],
+  "attributed_to": [],
+  "notes": "The spreading of hatred is attributed to technologies ('social networks and artificial intelligence'), not a named actor, so attributed_to is empty. The pledge on intercultural dialogue and tolerance (q2) follows the hatred sentence but names neither hate speech nor the information space and has no explicit link, so under rule 8.2 it is not recorded as a commitment. Substantive rather than passing: the point is specific (what spreads it, how fast) and is not a list item."
+ }
+]

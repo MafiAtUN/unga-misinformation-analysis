@@ -1,0 +1,169 @@
+[
+ {
+  "iso": "ARG",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "AUS",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "BLR",
+  "verdict": "revised",
+  "changes": [
+   "q1 widened (from full statement) to include 'Sensible politicians in Europe today are an endangered species', because the democracy framing rested on that sentence, which was outside the quote (rule 8.4)",
+   "summary adjusted to match the widened quote; notes updated accordingly"
+  ]
+ },
+ {
+  "iso": "BLZ",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "BTN",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "BRN",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "CPV",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "CRI",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "CUB",
+  "verdict": "revised",
+  "changes": [
+   "relevance substantive -> central: the source PDF shows the topic in two paragraphs, one of them (the US 'inundates its huge communication platforms with false claims') a short paragraph dedicated to it — a dedicated paragraph plus a return (rule 8.6)",
+   "relevance_reason and notes rewritten to state this"
+  ]
+ },
+ {
+  "iso": "SLV",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "ETH",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "GAB",
+  "verdict": "revised",
+  "changes": [
+   "added commitment c1 (action, legislation_regulation) from the full statement, para. 28: 'Already experiencing these multifaceted harms, Gabon has had to undertake more appropriate and secure regulation of the digital sector…' — 'these multifaceted harms' explicitly refers back to the list naming disinformation (rules 8.2, 8.3)",
+   "summary extended to report that action; notes updated (the coder had flagged it but could not record it)"
+  ]
+ },
+ {
+  "iso": "HTI",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "IRL",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "ISR",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "JPN",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "JOR",
+  "verdict": "revised",
+  "changes": [
+   "relevance adjacent -> passing: the full statement says Jordan is 'promoting the true image of Islam against the voices of hate' (countering hateful discourse about a religion), a clause the coder's passage did not contain",
+   "framing hate_cohesion added with that sentence as q1 (passage 'full'); the journalists quote kept as q2 without a framing",
+   "commitment c1 added (action, institutions_programmes): the same sentence reports an ongoing national effort against hate",
+   "summary, relevance_reason and notes rewritten accordingly"
+  ]
+ },
+ {
+  "iso": "MYS",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "MLI",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "NZL",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "PAK",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "PAN",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "RUS",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "SLB",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "SYR",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "TGO",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "TUR",
+  "verdict": "revised",
+  "changes": [
+   "framing targeted added with q3 (from the full statement): 'they will resort to all kinds of perception management operations in an attempt to silence our voice' says Turkey is the object of manipulation campaigns (rule 8.5)",
+   "summary extended to report that; notes record why the AI-framework calls are not commitments (no explicit link, rule 8.2) and why relevance stays substantive"
+  ]
+ },
+ {
+  "iso": "UKR",
+  "verdict": "confirmed",
+  "changes": []
+ },
+ {
+  "iso": "GBR",
+  "verdict": "revised",
+  "changes": [
+   "added q5 (full statement): the National Centre for information defence 'to detect, attribute and disrupt these kinds of hostile state information attacks to support and defend our democracy' — the response the coder's passage stopped short of; cited for democracy and conflict_security",
+   "added commitments from the full statement, each tied by 'this poisonous tide' / 'this is a shared challenge' / 'these actors' to the information attacks (rule 8.2): c2 pledge (architecture to stem this poisonous tide, institutions_programmes); c3 action (National Centre for information defence, institutions_programmes); c4 pledge (use UK experience to help other countries, international_cooperation); c5 action (supported Moldova to protect its elections from Russian interference, international_cooperation); c6 pledge (ready to share understanding of how these actors work, international_cooperation)",
+   "attributed_to: added 'those who want to run a negative, corrosive narrative about life in Britain', the statement's own words for spreaders of a narrative that 'bears no resemblance to reality'",
+   "summary and relevance_reason updated to include the response; notes updated (affordability pledge deliberately not recorded)"
+  ]
+ }
+]

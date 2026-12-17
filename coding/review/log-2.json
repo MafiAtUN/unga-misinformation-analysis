@@ -1,0 +1,159 @@
+[
+  {
+    "iso": "BGD",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "BIH",
+    "verdict": "revised",
+    "changes": [
+      "notes: resolved the coder's open request to check what 'lies' refers to — the full statement never identifies the lies or who spread them, so 'targeted' stays unassigned; recorded that the Mladić-glorification passage was considered and not coded (not framed as hate speech or propaganda)"
+    ]
+  },
+  {
+    "iso": "COM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "EST",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "EU",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "GRC",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "GTM",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "KEN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "KIR",
+    "verdict": "revised",
+    "changes": [
+      "relevance adjacent -> passing: 'online harms' is named as its own list item, distinct from cybercrime, and the codebook counts online harms as information integrity (rule 8.2); a list mention is passing under rule 8.6",
+      "framings added conflict_security and development_divide, both shown by q1 ('online harms that can undermine security'; 'With limited redundancy and technical capacity, island States face threats')",
+      "summary and relevance_reason rewritten for the passing level; notes record the close call"
+    ]
+  },
+  {
+    "iso": "LAO",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "LBN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "LBR",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "LBY",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "MWI",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "MLT",
+    "verdict": "revised",
+    "changes": [
+      "q3 replaced ('Just look at the weather extremes...') with the full-statement sentence calling 'man made climate change' the greatest threat: health_climate_science rested on context the quotes did not show (rule 8.4); the word 'climate' was in no quote",
+      "commitment c3 added (call, un_frameworks): 'Tackling them must be a priority. The priority for this United Nations.' — 'them' is the list of threats naming disinformation (rules 8.2/8.3); outside the coder's passages",
+      "commitment c4 added (call, capacity_financing): 'We need to embrace every emerging technology that can help us fend off those threats and build our digital resilience today.' — explicit back-reference to the same threats (rules 8.2/8.3); a call, not a pledge",
+      "summary rewritten to rest on the new q3 (climate change) rather than 'extreme weather in Europe'; notes updated"
+    ]
+  },
+  {
+    "iso": "MEX",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "NER",
+    "verdict": "revised",
+    "changes": [
+      "relevance passing -> substantive: q1 is a full sentence, not a list item, making a specific point (propaganda maintained a false idea of Africa, undermining trust), and the Sahel passage develops narrative imposition over several sentences (rule 8.6)",
+      "q3 added from the full statement ('They want to convince us ... tutelage of Emmanuel Macron's France and its allies ...'), the clearest evidence for sovereignty (narrative dominance by powerful states)",
+      "summary rewritten to cover q3; notes updated (no attribution inferred; AES media outlets not a commitment)"
+    ]
+  },
+  {
+    "iso": "NOR",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "OMN",
+    "verdict": "revised",
+    "changes": [
+      "relevance substantive -> central: the Muscat Plan passage is a dedicated paragraph under its own 'Honorable Delegates' salutation, between the Palestine and sustainable-development sections; rule 8.6 makes a dedicated paragraph, even a short one, central"
+    ]
+  },
+  {
+    "iso": "POL",
+    "verdict": "revised",
+    "changes": [
+      "notes only: recorded that the 'hybrid war' passage (outside the coder's passages) was checked and not coded because it names no information, disinformation or propaganda element"
+    ]
+  },
+  {
+    "iso": "QAT",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "LCA",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "SVN",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "ESP",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "TLS",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "TTO",
+    "verdict": "confirmed",
+    "changes": []
+  },
+  {
+    "iso": "UZB",
+    "verdict": "revised",
+    "changes": [
+      "commitment c1 removed: 'Uzbekistan will consistently continue international cooperation aimed at strengthening dialogue between cultures and religions...' names no information-integrity subject and is linked to the hatred sentence only by adjacency; rule 8.2 says the same paragraph is not enough",
+      "summary, relevance_reason and notes reworded so they no longer present that sentence as an information-integrity pledge; relevance stays substantive"
+    ]
+  }
+]
